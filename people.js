@@ -72,5 +72,5 @@ const first=()=>{cur='UG';$('cs').value='UG';const T_=r(under(WB.UG.a,yrs('UG'))
 const from=()=>{if(!location.hash&&!store('pp-in')){first();return}const[a,k]=location.hash.slice(1).split('-');if(a==='ranking'){pick('UG','rule');rank();return}const A=a.toUpperCase();pick(WB[A]&&C[A]?A:'NG',k)};
 Voice.muted=()=>mute;const ss=()=>{$('snd').setAttribute('aria-pressed',!mute);$('wv').style.opacity=mute?0:1};$('snd').onclick=()=>{mute=!mute;store('pa-mute',mute);ss();mute?Voice.stop():speak()};ss();
 const boot=()=>{try{init()}catch(e){console.error(e);$('big').textContent='This browser cannot draw 3D.';return}size();from();P.forEach(p=>{p.x=p.tx*1.6;p.z=p.tz-9});addEventListener('resize',size);addEventListener('hashchange',from);requestAnimationFrame(frame)};
-new T.TextureLoader().load(window.SHEET||'https://cdn.jsdelivr.net/gh/EnduraK/power-atlas@SHEETV/people-sheet.webp',t=>{t.encoding=T.sRGBEncoding;t.anisotropy=8;sheet=t;boot()},undefined,()=>{$('big').textContent='The picture of the crowd did not load. Try again.'});
+new T.TextureLoader().load(window.SHEET||'https://cdn.jsdelivr.net/gh/EnduraK/power-atlas@cacd87ccfb8e93559826956a27ceeb0c5605f818/people-sheet.webp',t=>{t.encoding=T.sRGBEncoding;t.anisotropy=8;sheet=t;boot()},undefined,()=>{$('big').textContent='The picture of the crowd did not load. Try again.'});
 }
