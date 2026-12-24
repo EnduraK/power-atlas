@@ -14,3 +14,5 @@ A.forEach((a,i)=>{a.href=L[i];if(i<3){a.target='_blank';a.rel='noopener'}});
 const c=S.querySelector('.m');c.onclick=async()=>{try{await navigator.clipboard.writeText(m);c.textContent='Copied. Paste it anywhere'}catch(x){const r=document.createRange();r.selectNodeContents(S.querySelector('p'));const g=getSelection();g.removeAllRanges();g.addRange(r);c.textContent='Press Ctrl and C to copy'}};
 S.querySelector('.n').onclick=()=>S.close();S.onclose=()=>done();S.showModal();c.focus()});
 try{Object.defineProperty(navigator,'share',{value:open,configurable:true})}catch(x){}})();
+/* Why never here? A view for Power Atlas only. */
+if(/power/.test(location.hostname)&&document.getElementById('ctl')){const n=document.createElement('script');n.src='https://cdn.jsdelivr.net/gh/EnduraK/power-atlas@8285a2a194db051f251d1837fd1ea8a195b937ee/never.js';document.head.append(n)}
