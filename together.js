@@ -15,3 +15,5 @@ const fix=(item,said='')=>{if(!D){D=document.createElement('dialog');D.id='tgd';
  F.onsubmit=async e=>{e.preventDefault();const b=F.querySelector('button'),O=F.querySelector('output');b.disabled=true;O.textContent='';try{await post({item,said,should:F.should.value,src:F.src.value});D.innerHTML='<h2>Thank you.</h2><p>A person will open your source and check it. If you are right, the atlas changes.</p><div><button>Done</button></div>';D.querySelector('button').onclick=()=>D.close()}catch(x){O.textContent=x.message&&!/fetch|JSON/i.test(x.message)&&x.message.length>8?x.message:'That did not send. Try again.';b.disabled=false}};D.showModal()};
 const link=(box,item,said)=>{if(!box||box.querySelector('.tgf'))return;const b=document.createElement('button');b.type='button';b.className='tgf';b.textContent='Something wrong? Correct it';b.onclick=e=>{e.stopPropagation();fix(item(),said())};box.append(b)};
 return{guess,fix,link}})();
+/* the share box for computers */
+{const s=document.createElement('script');s.src='https://endurak-power-atlas.static.hf.space/share.js';document.head.append(s)}
