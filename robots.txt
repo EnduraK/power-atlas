@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://endurak-power-atlas.static.hf.space/sitemap.xml
