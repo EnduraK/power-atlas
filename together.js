@@ -1,3 +1,8 @@
+/* Visits: counted by day, country and where people came from. Nothing is stored on the device, no names, no cookies. ?visits shows the numbers. */
+window.Visits=window.Visits||(()=>{const U='https://atlas-people.khalikoketokun.workers.dev/',send=(q,v=1)=>{try{if(!navigator.webdriver||window.__countTest)navigator.sendBeacon(U,JSON.stringify({q,v}))}catch(e){}},p=new URLSearchParams(location.search),n=performance.getEntriesByType('navigation')[0];let h='';try{h=new URL(document.referrer).hostname}catch(e){}
+const M=[['reddit',/reddit/],['youtube',/youtu/],['linkedin',/linkedin|lnkd/],['instagram',/instagram/],['tiktok',/tiktok/],['google',/google|bing|duckduck/],['whatsapp',/whatsapp/],['x',/(^|\.)(t\.co|x\.com|twitter\.com)$/],['our-sites',/endurak-|36lion/]],t=(p.get('s')||'').toLowerCase().replace(/[^a-z0-9-]/g,'').slice(0,20),s={yt:'youtube',ig:'instagram',li:'linkedin',r:'reddit',wa:'whatsapp',tt:'tiktok'}[t]||t||(M.find(m=>m[1].test(h))||[h?'other':'direct'])[0];
+if(!p.has('visits')&&h!==location.hostname&&(!n||n.type==='navigate')){send('visit');send('day-'+new Date().toISOString().slice(0,10));send('from-'+s)}
+return{send}})();
 /* What people do together: guess against your own country, and send a correction with its source. */
 window.Together=(()=>{const U='https://atlas-people.khalikoketokun.workers.dev/',post=b=>fetch(U,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(b)}).then(async r=>{const j=await r.json();if(!r.ok)throw Error(j.error||'');return j});
 const THE_='US GB NL AE PH CD CG CF DO GM BS CZ MV SC SB KM MH'.split(' ');
