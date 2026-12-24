@@ -1,0 +1,42 @@
+// The gate: a stranger opens each site on 3 screens and presses every button. Nothing ships if a check fails.
+const {chromium,devices}=require('playwright');const fs=require('fs');const axe=fs.readFileSync(require.resolve('axe-core/axe.min.js'),'utf8');
+const SITES=process.env.ONLY?JSON.parse(process.env.ONLY):{power:'https://endurak-power-atlas.static.hf.space/index.html',people:'https://endurak-power-atlas.static.hf.space/people.html',arch:'https://endurak-architecture-atlas.static.hf.space/index.html',foot:'https://endurak-football-atlas.static.hf.space/index.html',nig:'https://endurak-nigeria-football.static.hf.space/index.html',lion:'https://36lion.vercel.app/',liontry:'https://36lion.vercel.app/try'};
+const SCREENS={laptop:{viewport:{width:1280,height:575}},phone:devices['iPhone 13'],small:{...devices['iPhone SE']}};
+const out=[],LS=new Set();const add=(s,v,k,m)=>{const x=[s,v,k,m].join(' | ');if(!out.includes(x)){out.push(x);console.log(x)}};
+(async()=>{const b=await chromium.launch({args:['--use-gl=swiftshader','--autoplay-policy=no-user-gesture-required']});
+for(const[s,u]of Object.entries(SITES))for(const[v,o]of Object.entries(SCREENS)){const c=await b.newContext({ignoreHTTPSErrors:true,...o});const p=await c.newPage();
+ // never send test guesses or corrections to the real counter, never write to the 36 Lion database
+ await p.route(/workers\.dev|supabase/,r=>r.fulfill({status:200,contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:'{"c":"NG","n":9,"avg":0.5,"all":40,"allAvg":0.5}'}));
+ p.on('pageerror',e=>add(s,v,'PAGE ERROR',e.message.slice(0,140)));p.on('console',m=>{if(m.type()==='error'&&!/ERR_|WebGL|GPU/.test(m.text()))add(s,v,'CONSOLE',m.text().slice(0,140))});
+ p.on('response',r=>{if(r.status()>=400&&!/favicon/.test(r.url()))add(s,v,'HTTP '+r.status(),r.url().slice(0,120))});p.on('dialog',d=>{add(s,v,'BROWSER POPUP',d.message().slice(0,80));d.dismiss()});
+ const t=Date.now();try{await p.goto(u,{waitUntil:'load',timeout:90000})}catch(e){add(s,v,'DID NOT OPEN',e.message.slice(0,80));await c.close();continue}
+ await p.waitForTimeout(3500);
+ const layout=async w=>{const r=await p.evaluate(()=>{const W=innerWidth,H=innerHeight,bad=[];if(document.documentElement.scrollWidth>W+1)bad.push('sideways scroll '+document.documentElement.scrollWidth+'>'+W);
+   const vis=e=>{const r=e.getBoundingClientRect(),c=getComputedStyle(e);return r.width>0&&r.height>0&&c.visibility!=='hidden'&&+c.opacity>.05&&!e.closest('[hidden],[inert],[aria-hidden=true]')};
+   const D=[...document.querySelectorAll('dialog[open]')].pop();
+   for(const e of (D||document).querySelectorAll('button,a[href],input,select,summary')){if(!vis(e))continue;const r=e.getBoundingClientRect(),n=(e.getAttribute('aria-label')||e.textContent||e.id||e.tagName).trim().slice(0,30);
+     let sc=false;for(let q=e.parentElement;q;q=q.parentElement){const k=getComputedStyle(q);if(/auto|scroll/.test(k.overflowX+k.overflowY)&&(q.scrollWidth>q.clientWidth+1||q.scrollHeight>q.clientHeight+1)){sc=true;break}}
+     if(!sc&&r.bottom>0&&r.top<H&&(r.left<-2||r.right>W+2))bad.push('cut off: '+n);
+     const x=r.left+r.width/2,y=r.top+r.height/2;if(!sc&&x>0&&x<W&&y>0&&y<H){const h=document.elementFromPoint(x,y);if(h&&h!==e&&!e.contains(h)&&!h.contains(e)&&!(e.labels&&[...e.labels].some(l=>l.contains(h)))){const P=h.closest('section,dialog,aside,[role=dialog]');if(!P||P.contains(e)||P.getBoundingClientRect().width*P.getBoundingClientRect().height<W*H*.45)bad.push('covered: '+n+' by '+(h.id||h.className&&String(h.className.baseVal??h.className).slice(0,20)||h.tagName))}}
+     if(!(e.getAttribute('aria-label')||e.textContent.trim()||e.title||e.labels&&e.labels.length||e.placeholder))bad.push('no name: '+e.outerHTML.slice(0,60));
+     if(W<500&&e.tagName==='BUTTON'&&(r.height<32||r.width<32)&&!sc)bad.push('small target '+Math.round(r.width)+'x'+Math.round(r.height)+': '+n)}
+   for(const e of document.querySelectorAll('h1,h2,h3,p,li,td,label,b,span')){if(e.children.length||!vis(e)||!e.textContent.trim())continue;const r=e.getBoundingClientRect();if(r.top<H&&r.bottom>0&&e.scrollWidth>e.clientWidth+3&&getComputedStyle(e).overflowX==='hidden'&&getComputedStyle(e).display!=='inline')bad.push('text cut: '+e.textContent.trim().slice(0,40))
+     if(/\b(undefined|NaN|\[object|null)\b/.test(e.textContent)&&r.height)bad.push('broken text: '+e.textContent.trim().slice(0,60))}
+   return bad});for(const x of r){const k=s+v+x.replace(/\d+/g,'#');if(!LS.has(k)){LS.add(k);add(s,v,'LAYOUT',w+' '+x)}}};
+ await layout('open:');
+ if(v!=='small'){await p.evaluate(axe);const a=await p.evaluate(()=>axe.run(document,{runOnly:['wcag2a','wcag2aa']}).then(r=>r.violations.map(x=>x.id+' ('+x.impact+') '+x.nodes.length+'x '+x.nodes[0].target)));for(const x of a)add(s,v,'ACCESS',x.slice(0,140))}
+ // press every button a person could reach, with the mouse, and notice buttons that do nothing
+ await p.evaluate(()=>{window.__m=0;new MutationObserver(l=>{window.__m+=l.filter(x=>x.attributeName!=='data-qa').length}).observe(document.documentElement,{subtree:true,childList:true,attributes:true,characterData:true});const w=navigator.clipboard&&navigator.clipboard.writeText;});
+ const seen=new Set(),blocked=new Map();let n=0,out_=0;const end=Date.now()+(+process.env.SECS||75)*1000;
+ const list=()=>p.evaluate(()=>{document.querySelectorAll('[data-qa]').forEach(e=>e.removeAttribute('data-qa'));const D=[...document.querySelectorAll('dialog[open]')].pop();return[...(D||document).querySelectorAll('button,summary,[role=button],[role=tab],a[href^="#"]')].map((e,i)=>{const c=getComputedStyle(e);let r=e.getBoundingClientRect();if(!r.width||!r.height||c.visibility==='hidden'||e.disabled||e.closest('[hidden],[inert]'))return null;const k=(e.id||'')+'/'+(e.getAttribute('aria-label')||e.textContent).trim().replace(/\d+/g,'#').slice(0,28)+'/'+Object.keys(e.dataset).filter(x=>x!=='qa').join();e.dataset.qa=i;return{i,k}}).filter(Boolean)}).catch(()=>[]);
+ const at=i=>p.evaluate(i=>{const e=document.querySelector(`[data-qa="${i}"]`);if(!e)return null;let r=e.getBoundingClientRect();if(r.top<0||r.bottom>innerHeight||r.left<0||r.right>innerWidth){e.scrollIntoView({block:'center',inline:'center',behavior:'instant'});r=e.getBoundingClientRect()}for(const[a,b]of[[.5,.5],[.25,.5],[.75,.5],[.5,.25]]){const x=r.left+r.width*a,y=r.top+r.height*b,h=document.elementFromPoint(x,y);if(h&&(h===e||e.contains(h)))return{x,y}}const h=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);return{by:h?(h.id||h.className&&String(h.className.baseVal??h.className).slice(0,24)||h.tagName):'off screen'}},i).catch(()=>null);
+ while(Date.now()<end&&n<160){const L=await list();let did=false;
+  for(const q of L){if(seen.has(q.k))continue;const a=await at(q.i);if(!a)continue;if(a.by){blocked.set(q.k,a.by);continue}
+   seen.add(q.k);blocked.delete(q.k);n++;did=true;const m0=await p.evaluate(()=>window.__m).catch(()=>-1),u0=p.url();await p.mouse.click(a.x,a.y);await p.waitForTimeout(500);
+   if(!p.url().startsWith(new URL(u).origin)){add(s,v,'LEFT SITE',q.k+' -> '+p.url().slice(0,80));await p.goto(u).catch(()=>{});await p.waitForTimeout(2500);break}
+   const m1=await p.evaluate(()=>window.__m).catch(()=>-2);if(m1===m0&&p.url()===u0)add(s,v,'DID NOTHING?',q.k);if(m1===undefined||m1<m0)await p.evaluate(()=>{window.__m=0;new MutationObserver(l=>window.__m+=l.length).observe(document.documentElement,{subtree:true,childList:true,attributes:true,characterData:true})}).catch(()=>{});
+   if(n<16||n%3===0)await layout('after "'+q.k.split('/')[1]+'":');break}
+  if(!did){if(out_++>5)break;if(out_%2){await p.keyboard.press('Escape');const x=await p.evaluate(()=>{for(const e of document.querySelectorAll('button')){const t=(e.getAttribute('aria-label')||e.textContent).trim();if(/^(close|skip|cancel|done)$/i.test(t)){const r=e.getBoundingClientRect();if(r.width){e.click();return t}}}}).catch(()=>0)}else{await p.goto(u,{waitUntil:'load'}).catch(()=>{});await p.waitForTimeout(3000);await p.evaluate(()=>{window.__m=0;new MutationObserver(l=>window.__m+=l.length).observe(document.documentElement,{subtree:true,childList:true,attributes:true,characterData:true})}).catch(()=>{})}await p.waitForTimeout(700)}else out_=0}
+ for(const[k,by]of blocked)if(!seen.has(k))add(s,v,'NEVER REACHABLE',k+' behind '+by);
+ console.log(`-- ${s} ${v}: ${n} buttons pressed, ${((Date.now()-t)/1000).toFixed(0)}s`);await c.close()}
+await b.close();fs.writeFileSync('report.txt',out.join('\n'));console.log('TOTAL',out.length)})()
