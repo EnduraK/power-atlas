@@ -1,3 +1,4 @@
+/* (c) 2026 Khalik Oketokoun. All rights reserved. */
 /* Fixes found by the release gate on 24 December 2026, kept in one place for every atlas. */
 {const h=location.hostname,s=document.createElement('style');
 if(/architecture/.test(h))s.textContent=`@media(max-height:700px) and (min-width:700px){#say{width:min(660px,calc(100% - 48px));max-height:calc(100dvh - 160px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}#say h1,#say h2{font-size:40px}}@media(max-height:480px) and (min-width:560px){#say{pointer-events:auto;max-height:calc(100dvh - 196px)}#say h1,#say h2{font-size:30px}}html:root{--hot:#d13305}#gb{background:#cf3205!important}`;
@@ -43,6 +44,8 @@ S.querySelector('.n').onclick=()=>S.close();S.onclose=()=>done();S.showModal();c
 try{Object.defineProperty(navigator,'share',{value:open,configurable:true})}catch(x){}})();
 /* Why never here? A view for Power Atlas only. */
 if(/power/.test(location.hostname)&&document.getElementById('ctl')){const n=document.createElement('script');n.src='https://cdn.jsdelivr.net/gh/EnduraK/power-atlas@8285a2a194db051f251d1837fd1ea8a195b937ee/never.js';document.head.append(n)}
+/* every leader in one picture, with a guess first */
+if(/power|localhost/.test(location.hostname)&&document.getElementById('ctl')){const n=document.createElement('script');n.src=(window.PA_ALL||'https://cdn.jsdelivr.net/gh/EnduraK/power-atlas@02ada87c74905483a22200abe145283bf15fe254/')+'all.js';document.head.append(n)}
 /* ?visits: the numbers, read without adding to them */
 if(new URLSearchParams(location.search).has('visits'))(async()=>{const get=async q=>{try{const j=await(await fetch('https://atlas-people.khalikoketokun.workers.dev/',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({q,v:0})})).json();return Math.round(j.all*j.allAvg)||0}catch(e){return null}};
 const D=document.createElement('dialog');D.setAttribute('aria-label','Visits');D.style.cssText='border:0;border-radius:16px;padding:26px;width:min(420px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;background:#fff;color:#14110f;font:500 17px/1.6 inherit;font-family:inherit';D.textContent='Counting...';document.body.append(D);D.showModal();
