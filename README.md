@@ -58,3 +58,7 @@ Then open `http://localhost:8000`.
 - Voice: Kokoro, an open voice model
 
 Each source keeps its own licence.
+
+## Rights
+
+© 2026 Khalik Oketokoun. All rights reserved. You may read the code and share links to the site. You may not copy, republish or sell it without written permission. Data from the sources above stays under its own licence.
