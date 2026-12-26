@@ -6,7 +6,7 @@ const out=[],LS=new Set();const add=(s,v,k,m)=>{const x=[s,v,k,m].join(' | ');if
 (async()=>{const b=await chromium.launch({args:['--use-gl=swiftshader','--autoplay-policy=no-user-gesture-required']});
 for(const[s,u]of Object.entries(SITES))for(const[v,o]of Object.entries(SCREENS)){const c=await b.newContext({ignoreHTTPSErrors:true,...o});const p=await c.newPage();
  // never send test guesses or corrections to the real counter, never write to the 36 Lion database
- await p.route(/workers\.dev|supabase/,r=>r.fulfill({status:200,contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:'{"c":"NG","n":9,"avg":0.5,"all":40,"allAvg":0.5}'}));
+ await p.route(/workers\.dev|supabase/,r=>r.fulfill({status:200,contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:'{"c":"NG","n":9,"avg":0.5,"all":40,"allAvg":0.5,"yes":0,"no":0,"list":[]}'}));
  p.on('pageerror',e=>add(s,v,'PAGE ERROR',e.message.slice(0,140)));p.on('console',m=>{if(m.type()==='error'&&!/ERR_|WebGL|GPU/.test(m.text()))add(s,v,'CONSOLE',m.text().slice(0,140))});
  p.on('response',r=>{if(r.status()>=400&&!/favicon/.test(r.url()))add(s,v,'HTTP '+r.status(),r.url().slice(0,120))});p.on('dialog',d=>{add(s,v,'BROWSER POPUP',d.message().slice(0,80));d.dismiss()});
  const t=Date.now();try{await p.goto(u,{waitUntil:'load',timeout:90000})}catch(e){add(s,v,'DID NOT OPEN',e.message.slice(0,80));await c.close();continue}
