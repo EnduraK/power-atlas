@@ -4,7 +4,7 @@
    node fast/build.mjs --check   says whether a copy is older than its original.
    LIVE=folder reads the originals from folder/<space>/ instead of the web. */
 import {transform} from 'esbuild';import fs from 'fs';import path from 'path';import {fileURLToPath} from 'url';
-const here=path.dirname(fileURLToPath(import.meta.url)),L=process.env.LIVE,AA='https://cdn.jsdelivr.net/gh/EnduraK/architecture-atlas@c3e636ad7b6e6212d8941c103dfdb9cbda098fe0/',PP='https://cdn.jsdelivr.net/gh/EnduraK/power-atlas@a88574bc477994917be127087ce60e1c660c8fac/';
+const here=path.dirname(fileURLToPath(import.meta.url)),L=process.env.LIVE,AA='https://cdn.jsdelivr.net/gh/EnduraK/architecture-atlas@c3e636ad7b6e6212d8941c103dfdb9cbda098fe0/',PP='https://cdn.jsdelivr.net/gh/EnduraK/power-atlas@030b258a2f922369ab089ff3715b1a1df9196470/';
 const P='power-atlas/',A='architecture-atlas/',W='wealth-atlas/',F='football-atlas/',N='nigeria-football/',b=['b0','b1','b2','b3','studio','body'];
 const S={'power-data':['data','data2','wb','voice'].map(x=>P+x),'power-map':['map1','map2','globe'].map(x=>P+x),'power-app':['together','app'].map(x=>P+x),'power-later':['history','reign','coups'].map(x=>P+x),
 'people-page':[...['crowd','studio','body','together'].map(x=>P+x),PP+'people'],
