@@ -1,0 +1,13 @@
+const {chromium,devices}=require('playwright');const fs=require('fs');
+const BLOCK=process.argv.includes('block'),only=process.argv[2]&&process.argv[2]!=='block'?process.argv[2].split(','):null;
+const ty=f=>/\.js$/.test(f)?'application/javascript':/\.html$/.test(f)?'text/html':/json$/.test(f)?'application/json':/css$/.test(f)?'text/css':'application/octet-stream';
+exports.mk=async(b,dev,o={})=>{const c=await b.newContext(dev);if(o.seen)await c.addInitScript(()=>{try{localStorage['pa-in']='1'}catch(e){}});
+await c.route(/static\.hf\.space/,r=>{const u=new URL(r.request().url()),n=u.hostname.replace('endurak-','').split('.')[0],f='/home/claude/fast/site/'+n+(u.pathname==='/'?'/index.html':u.pathname);if(!fs.existsSync(f))return r.fulfill({status:404,body:''});r.fulfill({contentType:ty(f),headers:{'access-control-allow-origin':'*'},body:fs.readFileSync(f)})});
+await c.route(/@LOCAL\/fast/,r=>{if(BLOCK)return r.abort();const f='/home/claude/power-atlas/fast/'+new URL(r.request().url()).pathname.split('/').pop();r.fulfill({contentType:ty(f),headers:{'access-control-allow-origin':'*'},body:fs.readFileSync(f)})});
+if(BLOCK)await c.route(/cdn\.jsdelivr\.net\/npm/,r=>r.abort());
+await c.route('**/*workers.dev/**',r=>r.fulfill({status:200,headers:{'access-control-allow-origin':'*'},contentType:'application/json',body:'{"p":[],"s":[],"n":0}'}));return c};
+if(require.main===module)(async()=>{const b=await chromium.launch({args:['--enable-unsafe-swiftshader']});
+for(const [dn,dev] of [['ph',devices['iPhone 13']],['pc',{viewport:{width:1280,height:640}}]])for(const s of ['power-atlas','architecture-atlas','wealth-atlas','football-atlas','nigeria-football','people']){if(only&&!only.includes(s))continue;const c=await exports.mk(b,dev,{seen:s!=='people'}),p=await c.newPage();const er=[];p.on('pageerror',e=>er.push(e.message));p.on('response',r=>{if(r.status()>=400)er.push(r.status()+r.url())});
+const u=s==='people'?'https://endurak-power-atlas.static.hf.space/index.html?s=yt':`https://endurak-${s}.static.hf.space/index.html`;const t=Date.now();await p.goto(u,{waitUntil:'load',timeout:60000}).catch(e=>er.push(e.message));await p.waitForTimeout(6000);
+const g=await p.evaluate(()=>({p:location.pathname+location.search,talk:!!window.Talk,ex:!!window.SENSE||!!document.getElementById('tkq'),four:!!window.Four,vis:!!window.Visits,ref:document.referrer,w:document.documentElement.scrollWidth-innerWidth,tdy:!!document.getElementById('tdy')}));
+console.log(dn,s,Date.now()-t,JSON.stringify(g),er.join(' | ')||'ok');await p.screenshot({path:`/tmp/f_${dn}_${s}${BLOCK?'_b':''}.png`,timeout:60000}).catch(e=>console.log('shot',e.message.slice(0,60)));await c.close()}await b.close()})()
