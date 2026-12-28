@@ -16,7 +16,7 @@ Who runs every country, how they got there, and for how long.
 
 ## How it was made
 
-The idea, the rules and the decisions are mine. The code was written with AI (Claude) under my direction. Next, I rebuild it from the ground up in my own code, starting with the data.
+Idea, direction, design, selection and final decisions: Khalik Oketokoun. Code written with AI (Claude), which also helped with research. Next, I rebuild it from the ground up in my own code, starting with the data.
 
 The rule: a fact goes on the site only if it has a source. If it cannot be confirmed, it is left out.
 
