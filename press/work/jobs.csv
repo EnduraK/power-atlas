@@ -1,0 +1,783 @@
+soc_code,job,median_pay_2025_usd (top value means at least),change_percent_2025_2035,change_in_jobs,openings_per_year,jobs_2025,typical_entry_education,on_the_job_training,interest_realistic_1_to_7,interest_investigative_1_to_7,interest_artistic_1_to_7,interest_social_1_to_7,interest_enterprising_1_to_7,interest_conventional_1_to_7,"source: BLS Employment Projections 2025-35 and O*NET 31.1 (USDOL/ETA, CC BY 4.0)"
+13-2011,Accountants and auditors,83680,5.0,79400,115300,1595200,Bachelor's degree,None,1.1,3.6,1.1,2.1,3.9,7.0
+27-2011,Actors,,0.0,0,6300,67500,"Some college, no degree",Long-term on-the-job training,2.3,2.2,7.0,4.1,4.0,1.8
+15-2011,Actuaries,130000,9.2,2900,1500,31200,Bachelor's degree,Long-term on-the-job training,1.8,4.4,1.1,2.5,3.3,6.3
+29-1291,Acupuncturists,76040,8.6,1300,800,14800,Master's degree,None,4.8,5.5,2.1,5.6,1.6,3.1
+51-9191,Adhesive bonding machine operators and tenders,46460,1.3,200,1300,12100,High school diploma or equivalent,Moderate-term on-the-job training,6.5,2.1,1.1,1.0,1.1,4.4
+23-1021,"Administrative law judges, adjudicators, and hearing officers",117860,0.0,0,500,17400,Doctoral or professional degree,Short-term on-the-job training,1.0,4.0,1.7,3.0,5.1,5.5
+11-3012,Administrative services managers,114130,5.2,14400,22000,279000,Bachelor's degree,None,1.4,2.1,1.1,3.7,6.5,6.3
+25-3011,"Adult basic education, adult secondary education, and english as a second language instructors",61540,-13.9,-5700,3800,41100,Bachelor's degree,None,2.3,3.1,3.9,7.0,2.8,3.4
+11-2011,Advertising and promotions managers,133660,-3.7,-1200,2300,33200,Bachelor's degree,None,1.0,1.7,3.9,3.1,7.0,4.4
+41-3011,Advertising sales agents,64820,-7.2,-7100,7800,99300,High school diploma or equivalent,Moderate-term on-the-job training,1.2,1.5,3.6,3.0,6.6,4.3
+17-3021,Aerospace engineering and operations technologists and technicians,82890,11.9,1400,1100,11600,Associate's degree,None,6.5,5.1,1.0,1.0,1.4,5.3
+17-2011,Aerospace engineers,134960,8.3,5700,3800,68700,Bachelor's degree,None,5.6,6.0,2.4,1.2,2.5,4.4
+13-1011,"Agents and business managers of artists, performers, and athletes",82890,9.7,2600,2400,26900,Bachelor's degree,None,1.0,1.8,3.6,4.1,6.5,3.7
+17-2021,Agricultural engineers,98590,6.9,100,100,1500,Bachelor's degree,None,6.6,6.3,2.2,1.7,2.3,3.8
+45-2091,Agricultural equipment operators,41730,8.6,5700,10100,66900,No formal educational credential,Moderate-term on-the-job training,7.0,2.5,1.0,1.0,1.3,3.7
+45-2011,Agricultural inspectors,49940,2.3,400,2500,17800,Bachelor's degree,Moderate-term on-the-job training,5.4,4.0,1.0,1.9,3.1,5.2
+25-1041,"Agricultural sciences teachers, postsecondary",98700,2.9,300,800,10900,Doctoral or professional degree,None,4.0,5.4,2.9,6.2,2.6,3.5
+19-4012,Agricultural technicians,49630,5.4,1100,2800,19500,Associate's degree,Moderate-term on-the-job training,6.8,4.6,1.0,1.5,2.0,4.3
+53-2021,Air traffic controllers,148080,1.7,400,2100,24000,Associate's degree,Long-term on-the-job training,4.6,2.4,1.0,2.7,4.3,5.0
+53-1041,Aircraft cargo handling supervisors,58170,9.2,900,900,9700,High school diploma or equivalent,None,4.6,2.2,1.0,2.5,5.4,4.8
+49-3011,Aircraft mechanics and service technicians,79870,5.4,7500,11400,140000,Postsecondary nondegree award,None,6.7,3.8,1.0,1.3,1.8,4.7
+53-6032,Aircraft service attendants,40450,5.6,1700,4000,31200,High school diploma or equivalent,Short-term on-the-job training,6.1,1.8,1.0,1.9,2.1,4.2
+51-2011,"Aircraft structure, surfaces, rigging, and systems assemblers",65380,-5.6,-1900,3100,34400,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.7,1.7,1.0,1.4,3.8
+53-2022,Airfield operations specialists,56850,7.8,1200,1500,15300,High school diploma or equivalent,Long-term on-the-job training,4.6,3.5,1.0,2.5,4.5,4.9
+53-2011,"Airline pilots, copilots, and flight engineers",232140,8.3,8700,11200,104600,Bachelor's degree,Moderate-term on-the-job training,4.7,3.2,1.4,2.5,3.8,4.7
+53-3011,"Ambulance drivers and attendants, except emergency medical technicians",35450,-1.3,-200,1400,14300,High school diploma or equivalent,Moderate-term on-the-job training,6.4,2.4,1.0,4.7,1.5,3.6
+39-3091,Amusement and recreation attendants,32150,3.7,15200,100400,408400,No formal educational credential,Short-term on-the-job training,4.2,1.0,1.7,4.4,3.8,4.7
+29-1211,Anesthesiologists,391490,3.6,1500,1100,41500,Doctoral or professional degree,Internship/residency,5.2,5.7,1.2,5.2,2.5,3.7
+45-2021,Animal breeders,51130,3.0,200,1000,6900,High school diploma or equivalent,Short-term on-the-job training,6.4,3.4,1.4,2.4,2.0,3.6
+39-2021,Animal caretakers,35360,12.1,44100,62800,365300,High school diploma or equivalent,Short-term on-the-job training,6.2,2.8,1.6,3.8,1.5,3.2
+33-9011,Animal control workers,45660,4.0,600,1500,13800,High school diploma or equivalent,Moderate-term on-the-job training,5.9,3.6,1.0,2.6,2.2,3.9
+19-1011,Animal scientists,68940,5.8,200,200,3400,Bachelor's degree,None,5.2,6.9,2.0,2.0,2.4,3.4
+39-2011,Animal trainers,39990,4.2,2000,6500,47800,High school diploma or equivalent,Moderate-term on-the-job training,6.5,2.3,1.8,3.6,2.1,3.0
+19-3091,Anthropologists and archeologists,70770,6.0,600,800,10200,Master's degree,None,4.0,6.8,4.2,3.7,1.6,3.2
+25-1061,"Anthropology and archeology teachers, postsecondary",99650,2.6,200,400,6500,Doctoral or professional degree,None,3.5,6.0,3.6,6.8,2.5,3.3
+23-1022,"Arbitrators, mediators, and conciliators",75530,4.7,500,300,10500,Bachelor's degree,Moderate-term on-the-job training,1.1,3.6,2.2,4.2,4.6,4.3
+17-1011,"Architects, except landscape and naval",99280,4.3,5300,6900,124600,Bachelor's degree,Internship/residency,4.9,3.9,4.1,2.5,3.6,4.4
+17-3011,Architectural and civil drafters,66150,5.2,5400,9100,104100,Associate's degree,None,5.5,4.2,4.5,1.6,1.5,4.9
+11-9041,Architectural and engineering managers,171270,5.5,12200,14900,220900,Bachelor's degree,None,3.0,4.6,2.6,3.0,6.4,4.4
+25-1031,"Architecture teachers, postsecondary",96870,2.6,300,700,9700,Doctoral or professional degree,None,3.4,5.1,4.5,6.8,2.5,3.2
+25-4011,Archivists,64550,3.4,300,1100,10300,Master's degree,None,2.9,4.7,2.9,3.0,1.8,6.0
+25-1062,"Area, ethnic, and cultural studies teachers, postsecondary",85020,2.7,400,1000,14300,Doctoral or professional degree,None,3.0,5.3,3.8,6.9,3.0,3.0
+27-1011,Art directors,114850,4.2,5900,12200,140200,Bachelor's degree,None,3.0,2.7,7.0,2.9,5.2,3.6
+25-1121,"Art, drama, and music teachers, postsecondary",78620,2.2,2600,8000,116900,Master's degree,None,3.0,4.1,5.7,7.0,2.1,2.6
+19-2011,Astronomers,128820,7.8,200,100,2400,Doctoral or professional degree,None,5.1,7.0,3.3,2.7,1.9,4.0
+27-2021,Athletes and sports competitors,66710,5.5,1300,2200,22900,No formal educational credential,Long-term on-the-job training,5.2,1.4,2.1,4.3,4.5,3.0
+29-9091,Athletic trainers,62520,12.7,4400,2400,35200,Master's degree,None,5.6,4.4,1.2,5.8,2.2,3.2
+19-2021,Atmospheric and space scientists,99070,2.6,300,800,10700,Bachelor's degree,None,4.8,6.3,2.7,2.5,2.7,4.4
+25-1051,"Atmospheric, earth, marine, and space sciences teachers, postsecondary",103170,2.4,300,800,12000,Doctoral or professional degree,None,4.0,5.6,3.1,6.5,2.4,3.6
+27-4011,Audio and video technicians,58100,3.9,3400,6600,87600,Postsecondary nondegree award,Short-term on-the-job training,5.2,2.7,3.2,2.0,1.9,4.6
+29-1181,Audiologists,95780,11.0,1600,600,14200,Doctoral or professional degree,None,4.0,5.9,2.2,5.9,1.8,4.0
+49-2097,Audiovisual equipment installers and repairers,52600,4.8,1100,2200,22400,Postsecondary nondegree award,Short-term on-the-job training,6.8,2.6,1.7,1.6,1.1,4.6
+53-6031,Automotive and watercraft service attendants,35670,3.8,3900,12900,102400,No formal educational credential,Short-term on-the-job training,6.4,1.3,1.0,2.0,2.2,4.4
+49-3021,Automotive body and related repairers,54890,3.7,6100,12600,163200,High school diploma or equivalent,Long-term on-the-job training,7.0,1.6,1.4,1.1,1.4,3.3
+49-3022,Automotive glass installers and repairers,47630,5.7,1300,1300,22600,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.2,1.0,1.3,1.4,3.7
+49-3023,Automotive service technicians and mechanics,50620,5.0,40900,66200,825800,Postsecondary nondegree award,Short-term on-the-job training,7.0,3.6,1.0,1.4,1.6,4.3
+49-2091,Avionics technicians,82280,9.4,1900,1700,19800,Postsecondary nondegree award,None,7.0,4.3,1.2,1.4,1.1,4.4
+39-6011,Baggage porters and bellhops,37080,-3.0,-900,3800,29200,High school diploma or equivalent,Short-term on-the-job training,4.9,1.0,1.0,3.5,2.6,4.8
+33-3011,Bailiffs,56600,-1.9,-300,1600,18000,High school diploma or equivalent,Moderate-term on-the-job training,4.8,2.2,1.0,3.3,4.0,4.5
+51-3011,Bakers,37160,5.5,14500,36500,262400,No formal educational credential,Moderate-term on-the-job training,6.3,1.7,2.4,1.7,2.1,4.2
+39-5011,Barbers,38210,3.3,2500,6900,75800,Postsecondary nondegree award,None,5.4,1.0,2.7,3.6,3.6,3.9
+35-3011,Bartenders,34340,5.0,37900,121200,762600,No formal educational credential,Short-term on-the-job training,4.6,1.0,2.3,3.7,3.8,4.5
+49-3091,Bicycle repairers,42780,-5.7,-700,1200,12200,High school diploma or equivalent,Moderate-term on-the-job training,7.0,1.8,1.2,1.6,1.5,3.3
+43-3011,Bill and account collectors,47030,-10.4,-16700,11200,160200,High school diploma or equivalent,Moderate-term on-the-job training,2.1,1.0,1.0,3.3,4.4,7.0
+43-3021,Billing and posting clerks,48500,-0.1,-200,37000,418000,High school diploma or equivalent,Moderate-term on-the-job training,2.8,1.6,1.0,1.5,2.8,7.0
+19-1021,Biochemists and biophysicists,127410,12.3,4300,2900,35200,Doctoral or professional degree,None,5.1,7.0,2.6,2.2,1.8,3.6
+17-2031,Bioengineers and biomedical engineers,109370,7.6,1800,1200,23800,Bachelor's degree,None,5.4,6.8,2.1,2.4,1.8,4.5
+25-1042,"Biological science teachers, postsecondary",84620,7.3,4500,4700,62000,Doctoral or professional degree,None,4.0,5.9,3.3,6.2,2.0,3.6
+19-1029,"Biological scientists, all other",98920,4.7,2800,4300,59600,Bachelor's degree,None,3.8,7.0,2.5,1.6,1.3,5.0
+19-4021,Biological technicians,57510,7.4,5500,9400,74400,Bachelor's degree,None,5.6,5.4,1.2,2.0,1.3,5.6
+47-2011,Boilermakers,76410,-1.8,-200,700,10200,High school diploma or equivalent,Apprenticeship,7.0,2.3,1.0,1.0,1.0,3.7
+43-3031,"Bookkeeping, accounting, and auditing clerks",50670,-5.6,-85600,144100,1532400,"Some college, no degree",Moderate-term on-the-job training,1.6,2.2,1.0,1.5,2.9,7.0
+47-2021,Brickmasons and blockmasons,62120,1.1,700,4100,62400,High school diploma or equivalent,Apprenticeship,7.0,2.0,1.7,1.1,1.2,3.8
+53-6011,Bridge and lock tenders,57700,-2.3,-100,300,3100,High school diploma or equivalent,Short-term on-the-job training,6.2,2.4,1.0,1.8,2.6,4.4
+27-3011,Broadcast announcers and radio disc jockeys,47340,-7.6,-1700,2000,21800,Bachelor's degree,None,1.7,2.0,5.7,3.5,4.4,3.1
+27-4012,Broadcast technicians,59570,-3.1,-800,1600,24100,Associate's degree,Short-term on-the-job training,4.8,3.0,2.8,2.1,2.5,5.1
+43-4011,Brokerage clerks,65750,-7.6,-2800,3400,36900,High school diploma or equivalent,Moderate-term on-the-job training,2.1,1.3,1.0,2.3,4.5,7.0
+13-2031,Budget analysts,91640,1.9,1000,2900,50400,Bachelor's degree,None,1.0,3.7,1.6,2.2,4.9,7.0
+49-3031,Bus and truck mechanics and diesel engine specialists,61770,3.6,11400,24400,316000,High school diploma or equivalent,Long-term on-the-job training,7.0,3.3,1.0,1.5,1.3,3.7
+53-3051,"Bus drivers, school",47920,0.7,2900,56500,396800,High school diploma or equivalent,Short-term on-the-job training,5.5,1.6,1.2,4.4,2.2,4.7
+53-3052,"Bus drivers, transit and intercity",59050,4.1,6900,21100,166400,High school diploma or equivalent,Moderate-term on-the-job training,6.0,1.0,1.0,3.6,2.8,4.7
+13-1199,"Business operations specialists, all other",83050,3.9,44700,98700,1157600,Bachelor's degree,None,2.0,4.4,1.7,3.1,5.2,5.1
+25-1011,"Business teachers, postsecondary",99080,5.9,6100,7600,103600,Doctoral or professional degree,None,2.0,4.8,3.2,6.4,3.8,3.8
+51-3021,Butchers and meat cutters,40140,2.4,3300,15100,138400,No formal educational credential,Moderate-term on-the-job training,6.3,1.4,1.8,1.9,2.8,3.9
+13-1020,Buyers and purchasing agents,77710,6.0,30800,47200,516100,Bachelor's degree,Moderate-term on-the-job training,3.5,1.8,1.2,1.9,5.1,5.6
+51-7011,Cabinetmakers and bench carpenters,46680,-2.9,-2400,6900,81800,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.0,2.5,1.1,1.2,3.4
+17-3028,Calibration technologists and technicians,67820,4.8,800,1500,17000,Associate's degree,None,6.3,4.1,1.1,1.6,1.0,5.6
+49-9061,Camera and photographic equipment repairers,52720,-15.5,-300,100,1800,High school diploma or equivalent,Long-term on-the-job training,6.9,2.7,1.9,1.2,1.0,4.8
+27-4031,"Camera operators, television, video, and film",74990,1.3,400,2500,32600,Bachelor's degree,None,4.9,2.0,5.0,1.8,2.3,3.6
+53-5021,"Captains, mates, and pilots of water vessels",92460,4.0,1700,3800,41300,Postsecondary nondegree award,None,5.6,2.6,1.0,1.9,4.2,4.6
+29-1212,Cardiologists,496010,4.8,900,500,18500,Doctoral or professional degree,Internship/residency,5.0,6.9,1.2,4.7,2.3,4.0
+29-2031,Cardiovascular technologists and technicians,74310,3.7,2400,3400,64500,Associate's degree,None,5.6,5.3,1.0,4.2,1.3,4.7
+25-2023,"Career/technical education teachers, middle school",65030,-0.5,-100,1000,16600,Bachelor's degree,None,3.3,3.3,3.4,7.0,2.3,3.8
+25-1194,"Career/technical education teachers, postsecondary",63820,-0.3,-400,8000,123100,Bachelor's degree,None,3.8,4.2,3.2,6.6,2.1,3.3
+25-2032,"Career/technical education teachers, secondary school",66270,-0.4,-400,6400,110500,Bachelor's degree,None,2.9,3.4,3.5,7.0,2.5,3.9
+43-5011,Cargo and freight agents,52260,6.2,6200,9000,100300,High school diploma or equivalent,Short-term on-the-job training,3.2,1.5,1.0,2.1,4.8,6.3
+47-2031,Carpenters,60580,3.9,35000,62800,889700,High school diploma or equivalent,Apprenticeship,6.8,1.9,2.2,1.9,1.8,3.5
+47-2041,Carpet installers,50340,-16.4,-2800,700,17400,No formal educational credential,Short-term on-the-job training,7.0,1.1,1.9,1.3,1.0,3.5
+17-1021,Cartographers and photogrammetrists,81390,7.4,1100,900,14700,Bachelor's degree,None,4.6,5.2,3.6,1.8,1.6,5.3
+41-2011,Cashiers,32880,-6.5,-200600,521300,3106300,No formal educational credential,Short-term on-the-job training,2.9,1.0,1.0,2.6,3.6,6.2
+47-2051,Cement masons and concrete finishers,57020,1.6,3300,13600,204800,No formal educational credential,Moderate-term on-the-job training,7.0,2.3,1.7,1.0,1.0,3.3
+35-1011,Chefs and head cooks,62470,6.6,14400,25200,220300,High school diploma or equivalent,None,4.8,1.7,2.7,3.0,5.1,4.4
+17-2041,Chemical engineers,125040,4.7,1000,1100,21900,Bachelor's degree,None,6.3,5.8,1.8,1.0,1.8,4.5
+51-9011,Chemical equipment operators and tenders,58040,3.6,5000,13900,140800,High school diploma or equivalent,Moderate-term on-the-job training,6.6,3.2,1.0,1.1,1.3,4.6
+51-8091,Chemical plant and system operators,78120,-5.2,-900,1300,16700,High school diploma or equivalent,Moderate-term on-the-job training,6.2,3.2,1.0,1.2,1.6,5.2
+19-4031,Chemical technicians,60390,4.9,3000,7600,60000,Associate's degree,Moderate-term on-the-job training,5.4,5.8,1.5,1.6,1.1,5.2
+25-1052,"Chemistry teachers, postsecondary",93250,2.3,600,1700,24900,Doctoral or professional degree,None,4.0,5.8,3.0,5.7,2.1,3.8
+19-2031,Chemists,91240,6.4,5500,5900,84900,Bachelor's degree,None,5.7,6.7,1.5,1.1,1.6,4.8
+11-1011,Chief executives,213990,3.2,9300,19100,291600,Bachelor's degree,None,1.3,3.0,2.2,3.5,7.0,5.0
+21-1021,"Child, family, and school social workers",59550,4.4,17800,33900,405100,Bachelor's degree,None,1.7,3.3,2.9,6.8,2.9,3.6
+39-9011,Childcare workers,34980,-2.0,-19900,150300,1010300,High school diploma or equivalent,Short-term on-the-job training,3.1,1.5,3.6,6.2,2.8,3.4
+29-1011,Chiropractors,79200,8.7,5300,2600,61700,Doctoral or professional degree,None,5.5,4.8,1.3,5.6,2.1,3.6
+27-2032,Choreographers,55310,3.1,100,600,4700,High school diploma or equivalent,Long-term on-the-job training,3.6,2.2,7.0,4.0,3.8,2.1
+17-3022,Civil engineering technologists and technicians,64950,3.2,2300,6100,70900,Associate's degree,None,5.8,5.4,2.9,1.6,2.0,5.3
+17-2051,Civil engineers,100840,6.4,24500,22700,380600,Bachelor's degree,None,6.4,5.2,2.2,1.7,2.7,4.6
+13-1031,"Claims adjusters, examiners, and investigators",78000,-5.5,-20600,20900,376100,High school diploma or equivalent,Long-term on-the-job training,1.2,3.5,1.0,2.6,4.8,6.2
+53-7061,Cleaners of vehicles and equipment,35830,3.9,16300,51500,419500,No formal educational credential,Short-term on-the-job training,7.0,1.2,1.0,1.0,1.0,4.0
+51-9192,"Cleaning, washing, and metal pickling equipment operators and tenders",43530,3.4,500,1700,16200,High school diploma or equivalent,Moderate-term on-the-job training,7.0,1.7,1.0,1.0,1.0,4.4
+21-2011,Clergy,60810,2.4,5700,19200,242000,Bachelor's degree,Moderate-term on-the-job training,2.1,2.1,3.4,5.9,4.2,2.9
+19-3033,Clinical and counseling psychologists,100580,11.7,9500,4100,81300,Doctoral or professional degree,Internship/residency,1.0,5.6,3.1,6.6,2.6,3.5
+29-2010,Clinical laboratory technologists and technicians,62930,2.7,9400,20800,343000,Bachelor's degree,None,5.8,6.2,1.1,2.8,1.5,5.0
+27-2022,Coaches and scouts,47320,6.1,18100,36400,298800,Bachelor's degree,None,4.2,2.2,2.4,5.3,5.2,3.4
+51-9124,"Coating, painting, and spraying machine setters, operators, and tenders",48250,2.5,4100,15300,164800,High school diploma or equivalent,Moderate-term on-the-job training,7.0,1.5,2.1,1.2,1.0,3.6
+51-2021,"Coil winders, tapers, and finishers",48220,-4.0,-500,1200,12900,High school diploma or equivalent,Moderate-term on-the-job training,6.5,2.3,1.0,1.1,1.4,4.2
+49-9091,"Coin, vending, and amusement machine servicers and repairers",47450,-3.4,-1200,3800,34700,High school diploma or equivalent,Short-term on-the-job training,6.1,1.8,1.0,1.2,1.9,5.7
+27-1021,Commercial and industrial designers,83910,2.4,900,2800,35400,Bachelor's degree,None,4.6,4.1,5.5,1.8,3.7,3.5
+49-9092,Commercial divers,72990,4.8,200,400,4000,Postsecondary nondegree award,Moderate-term on-the-job training,7.0,3.6,1.4,1.1,1.7,3.1
+53-2012,Commercial pilots,123220,5.2,2600,5200,50400,Postsecondary nondegree award,Moderate-term on-the-job training,4.8,2.6,1.1,2.6,3.9,4.8
+25-1122,"Communications teachers, postsecondary",78580,2.1,800,2400,35800,Doctoral or professional degree,None,2.2,4.6,3.8,7.0,3.1,3.6
+21-1094,Community health workers,51850,12.7,8200,7000,64700,High school diploma or equivalent,Short-term on-the-job training,2.0,3.5,2.2,6.6,3.5,3.4
+11-3111,Compensation and benefits managers,149230,1.1,300,1600,23700,Bachelor's degree,None,1.0,2.2,1.4,3.8,7.0,5.7
+13-1141,"Compensation, benefits, and job analysis specialists",78210,6.0,7100,9000,118100,Bachelor's degree,None,1.3,3.4,1.4,3.6,5.4,5.8
+13-1041,Compliance officers,80730,3.8,16700,32700,436400,Bachelor's degree,Moderate-term on-the-job training,2.5,3.1,1.0,3.0,4.1,6.3
+15-1221,Computer and information research scientists,140300,21.8,8400,2900,38600,Master's degree,None,3.7,7.0,3.0,2.0,2.5,4.8
+11-3021,Computer and information systems managers,175140,15.8,108100,53500,685800,Bachelor's degree,None,2.7,4.5,1.5,2.4,5.1,5.9
+17-2061,Computer hardware engineers,161740,9.1,6900,4100,76100,Bachelor's degree,None,5.7,5.6,1.8,1.8,2.0,5.4
+15-1241,Computer network architects,134050,7.7,14100,9600,181800,Bachelor's degree,None,4.0,5.3,2.2,2.2,3.2,5.1
+15-1231,Computer network support specialists,76220,1.2,1900,9000,152500,Associate's degree,Moderate-term on-the-job training,4.4,4.6,1.0,2.3,2.6,5.4
+51-9161,Computer numerically controlled tool operators,50690,-9.4,-15900,12500,170000,High school diploma or equivalent,Moderate-term on-the-job training,6.4,2.9,1.2,1.0,1.4,5.4
+51-9162,Computer numerically controlled tool programmers,68120,5.9,1700,2700,28600,Postsecondary nondegree award,Moderate-term on-the-job training,4.9,3.6,1.5,1.4,1.7,5.9
+15-1299,"Computer occupations, all other",116580,5.1,24200,27000,471200,Bachelor's degree,None,2.4,4.4,2.4,2.3,3.8,5.5
+15-1251,Computer programmers,100390,-7.3,-8100,4400,110800,Bachelor's degree,None,3.4,5.1,2.5,2.0,2.1,5.9
+25-1021,"Computer science teachers, postsecondary",96980,4.9,2200,3200,43900,Doctoral or professional degree,None,3.1,5.7,3.3,5.9,2.3,4.0
+15-1211,Computer systems analysts,105850,7.9,42900,32900,544400,Bachelor's degree,None,3.3,6.4,2.0,1.9,2.2,5.9
+15-1232,Computer user support specialists,61860,-3.5,-26200,39700,750600,"Some college, no degree",Moderate-term on-the-job training,4.1,3.8,1.0,3.3,2.4,6.0
+49-2011,"Computer, automated teller, and office machine repairers",47810,-3.0,-2100,6100,72100,"Some college, no degree",Short-term on-the-job training,5.8,2.6,1.0,1.8,1.8,5.5
+39-6012,Concierges,38950,2.6,1300,6900,50200,High school diploma or equivalent,Moderate-term on-the-job training,2.7,1.0,2.3,5.3,4.7,4.2
+19-1031,Conservation scientists,73010,5.3,1500,2100,27700,Bachelor's degree,None,5.2,5.7,2.0,2.9,3.2,4.0
+47-4011,Construction and building inspectors,74690,0.0,0,14800,153900,High school diploma or equivalent,Moderate-term on-the-job training,6.2,4.1,1.2,1.5,2.2,5.4
+47-2061,Construction laborers,47120,7.3,109300,120000,1489300,No formal educational credential,Short-term on-the-job training,7.0,2.7,1.4,1.2,1.4,3.6
+11-9021,Construction managers,114990,9.1,55200,49700,609100,Bachelor's degree,Moderate-term on-the-job training,4.7,3.2,1.7,2.4,5.7,4.8
+47-5041,Continuous mining machine operators,61810,3.2,400,1400,14000,No formal educational credential,Moderate-term on-the-job training,7.0,2.5,1.0,1.0,1.3,4.1
+49-9012,"Control and valve installers and repairers, except mechanical door",74340,4.3,2200,3600,50400,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.8,1.0,1.2,1.0,4.5
+53-7011,Conveyor operators and tenders,42420,-2.6,-800,2200,29000,No formal educational credential,Short-term on-the-job training,6.1,1.4,1.0,1.2,2.6,5.0
+35-2011,"Cooks, fast food",30890,0.6,3600,86400,640500,No formal educational credential,Short-term on-the-job training,6.3,1.4,1.8,2.4,3.4,4.3
+35-2012,"Cooks, institution and cafeteria",37450,2.8,12600,62900,454000,No formal educational credential,Short-term on-the-job training,5.9,1.8,2.0,3.2,3.2,4.4
+35-2013,"Cooks, private household",47940,5.1,1800,5000,35400,Postsecondary nondegree award,None,5.0,1.4,3.8,3.8,3.6,3.7
+35-2014,"Cooks, restaurant",37390,12.1,171400,218600,1417500,No formal educational credential,Moderate-term on-the-job training,5.6,1.6,2.7,2.9,3.7,3.8
+35-2015,"Cooks, short order",35880,-5.2,-7200,17400,138700,No formal educational credential,Short-term on-the-job training,6.1,1.0,2.3,3.2,3.7,4.4
+51-9193,Cooling and freezing equipment operators and tenders,41330,5.9,500,800,7700,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.3,1.0,1.4,1.1,4.3
+33-3012,Correctional officers and jailers,58940,-7.4,-29500,28400,397800,High school diploma or equivalent,Moderate-term on-the-job training,5.3,1.7,1.0,3.9,3.2,4.8
+43-4021,Correspondence clerks,46800,-5.6,-300,500,4800,High school diploma or equivalent,Short-term on-the-job training,1.3,2.5,1.6,2.7,3.4,6.9
+13-1051,Cost estimators,78740,-3.1,-6900,17600,226400,Bachelor's degree,Moderate-term on-the-job training,3.0,3.2,1.1,1.7,4.6,6.4
+39-3092,Costume attendants,50400,5.9,400,1700,6600,High school diploma or equivalent,Short-term on-the-job training,3.9,1.0,5.6,3.3,2.8,4.3
+41-2021,Counter and rental clerks,41300,3.0,12400,46100,409400,No formal educational credential,Short-term on-the-job training,3.2,1.0,1.3,3.3,3.9,5.9
+43-5021,Couriers and messengers,39200,8.0,18200,23800,228900,High school diploma or equivalent,Short-term on-the-job training,4.5,1.1,1.0,3.0,2.9,5.1
+27-3092,Court reporters and simultaneous captioners,72420,-0.1,0,1800,19900,Postsecondary nondegree award,Short-term on-the-job training,2.2,2.1,2.9,2.9,2.6,5.6
+43-4031,"Court, municipal, and license clerks",48700,3.4,6300,17100,187000,High school diploma or equivalent,Long-term on-the-job training,2.0,1.9,1.1,3.5,4.2,6.2
+27-1012,Craft artists,46080,2.0,200,1000,11500,No formal educational credential,Long-term on-the-job training,5.9,1.8,5.9,1.7,2.9,2.7
+53-7021,Crane and tower operators,68080,3.8,1600,3500,42900,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.2,1.0,1.2,1.3,3.9
+13-2041,Credit analysts,83510,-4.3,-2800,3100,64700,Bachelor's degree,None,1.0,3.8,1.0,2.4,4.6,6.8
+43-4041,"Credit authorizers, checkers, and clerks",50080,-7.4,-900,900,12200,High school diploma or equivalent,Moderate-term on-the-job training,1.0,1.9,1.0,3.4,4.5,7.0
+13-2071,Credit counselors,52230,3.3,1000,2000,31200,Bachelor's degree,Moderate-term on-the-job training,1.0,2.6,1.8,4.9,4.7,5.4
+39-4012,Crematory operators,43650,3.1,100,500,3000,High school diploma or equivalent,Short-term on-the-job training,6.0,2.1,1.5,2.7,1.5,4.4
+25-1111,"Criminal justice and law enforcement teachers, postsecondary",76590,1.5,200,1100,15700,Doctoral or professional degree,None,2.4,4.9,3.3,6.8,3.4,3.6
+33-9091,Crossing guards and flaggers,38100,3.5,3300,17300,94800,No formal educational credential,Short-term on-the-job training,5.9,1.6,1.1,3.1,3.0,3.6
+51-9021,"Crushing, grinding, and polishing machine setters, operators, and tenders",48540,-1.7,-400,2300,26600,High school diploma or equivalent,Moderate-term on-the-job training,6.8,2.1,1.0,1.0,1.4,4.6
+25-4012,Curators,63420,4.9,700,1600,14200,Master's degree,None,2.5,3.4,3.0,3.8,3.8,5.4
+43-4051,Customer service representatives,44770,-5.3,-141800,289500,2666000,High school diploma or equivalent,Short-term on-the-job training,2.0,1.6,1.0,3.8,5.1,6.3
+51-9031,"Cutters and trimmers, hand",38020,-18.9,-1100,500,5900,No formal educational credential,Short-term on-the-job training,6.2,1.2,2.2,1.1,1.0,3.8
+51-9032,"Cutting and slicing machine setters, operators, and tenders",46570,-0.9,-400,5400,45900,High school diploma or equivalent,Moderate-term on-the-job training,6.7,1.6,1.0,1.0,1.2,4.4
+51-4031,"Cutting, punching, and press machine setters, operators, and tenders, metal and plastic",46330,-10.5,-17900,13200,171000,High school diploma or equivalent,Moderate-term on-the-job training,6.9,2.2,1.1,1.0,1.0,4.3
+27-2031,Dancers,,2.2,300,1600,13800,No formal educational credential,Long-term on-the-job training,4.8,1.4,6.4,3.6,3.2,1.6
+43-9021,Data entry keyers,41340,-25.5,-33600,7700,131800,High school diploma or equivalent,Short-term on-the-job training,3.0,2.3,1.0,1.2,1.7,7.0
+15-2051,Data scientists,120230,34.6,95400,24800,275600,Bachelor's degree,None,2.2,7.0,2.6,1.7,1.7,5.4
+15-1242,Database administrators,104620,-0.1,-100,3300,75000,Bachelor's degree,None,2.8,4.8,1.2,2.3,2.9,6.6
+15-1243,Database architects,139500,9.4,6500,3900,69500,Bachelor's degree,None,2.6,5.6,2.2,1.9,2.7,6.1
+41-9011,Demonstrators and product promoters,39320,0.2,100,11400,70400,No formal educational credential,Short-term on-the-job training,3.2,1.9,3.3,3.3,5.4,3.6
+31-9091,Dental assistants,48070,7.4,28800,53000,388600,Postsecondary nondegree award,None,4.5,3.6,1.0,4.4,1.3,5.4
+29-1292,Dental hygienists,98100,8.0,17900,15000,225300,Associate's degree,None,5.3,4.5,1.1,5.4,1.7,4.3
+51-9081,Dental laboratory technicians,49610,-5.9,-2000,3600,34400,High school diploma or equivalent,Moderate-term on-the-job training,6.6,4.5,1.5,2.7,1.0,4.1
+29-1021,"Dentists, general",170950,5.7,8100,4200,141900,Doctoral or professional degree,None,5.2,5.5,1.2,4.4,2.0,3.7
+29-1213,Dermatologists,328730,6.8,800,400,12200,Doctoral or professional degree,Internship/residency,4.8,6.4,1.9,4.6,1.8,3.8
+47-5011,"Derrick operators, oil and gas",58620,1.6,200,900,10700,No formal educational credential,Short-term on-the-job training,7.0,2.5,1.0,1.0,1.6,3.6
+43-9031,Desktop publishers,55290,-14.5,-700,300,4600,Associate's degree,Short-term on-the-job training,3.4,2.8,4.2,1.7,1.7,5.7
+33-3021,Detectives and criminal investigators,93790,0.2,200,7800,120500,High school diploma or equivalent,Moderate-term on-the-job training,4.2,4.9,1.2,2.7,4.0,4.8
+29-2032,Diagnostic medical sonographers,96590,13.9,12900,6000,92200,Associate's degree,None,5.9,4.8,1.3,4.1,1.5,5.0
+29-2051,Dietetic technicians,37640,2.7,900,4200,32100,Associate's degree,None,3.8,3.4,2.5,5.0,2.6,3.8
+29-1031,Dietitians and nutritionists,76400,7.7,6700,5700,86300,Bachelor's degree,Internship/residency,3.0,4.8,2.4,5.5,3.4,3.4
+35-9011,Dining room and cafeteria attendants and bartender helpers,33980,5.3,28900,95300,546600,No formal educational credential,Short-term on-the-job training,5.6,1.0,1.0,3.7,2.3,4.6
+21-2021,"Directors, religious activities and education",52100,3.3,4700,13000,141900,Bachelor's degree,None,1.0,2.7,3.4,7.0,6.2,3.2
+27-2091,"Disc jockeys, except radio",,3.8,600,1700,16900,High school diploma or equivalent,Short-term on-the-job training,3.0,1.6,4.8,2.9,3.6,3.5
+35-9021,Dishwashers,34810,-1.0,-4800,68900,480400,No formal educational credential,Short-term on-the-job training,7.0,1.0,1.0,1.8,1.4,4.4
+43-5032,"Dispatchers, except police, fire, and ambulance",50340,-0.7,-1500,16000,203500,High school diploma or equivalent,Moderate-term on-the-job training,5.3,1.4,1.0,2.7,2.9,5.4
+41-9091,"Door-to-door sales workers, news and street vendors, and related workers",41380,-10.4,-5300,4800,50900,No formal educational credential,Short-term on-the-job training,3.6,1.0,2.0,2.8,5.5,4.7
+53-7031,Dredge operators,49640,0.7,0,100,1300,High school diploma or equivalent,Moderate-term on-the-job training,6.6,3.0,1.0,1.4,2.3,3.5
+51-4032,"Drilling and boring machine tool setters, operators, and tenders, metal and plastic",49080,-9.5,-400,400,4700,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.8,1.0,1.0,1.0,4.3
+53-3031,Driver/sales workers,38770,7.9,35200,45500,442900,High school diploma or equivalent,Short-term on-the-job training,5.3,1.0,1.0,2.4,3.7,4.7
+47-2081,Drywall and ceiling tile installers,58930,2.5,2500,6600,102200,No formal educational credential,Moderate-term on-the-job training,7.0,2.0,2.3,1.2,1.0,3.1
+47-5023,"Earth drillers, except oil and gas",60190,3.6,700,1400,19500,High school diploma or equivalent,Long-term on-the-job training,7.0,3.6,1.1,1.2,1.7,3.7
+25-1063,"Economics teachers, postsecondary",123920,2.4,400,1000,14600,Doctoral or professional degree,None,2.7,5.6,3.0,6.2,3.4,3.9
+19-3011,Economists,124720,4.7,900,1100,18600,Master's degree,None,1.4,7.0,2.4,2.4,3.9,4.5
+27-3041,Editors,77920,-1.1,-1100,7900,105000,Bachelor's degree,None,1.0,2.9,5.4,2.6,4.1,4.7
+11-9032,"Education administrators, kindergarten through secondary",105870,-0.3,-1200,20600,343800,Master's degree,None,1.3,3.1,2.8,5.7,5.3,4.7
+11-9033,"Education administrators, postsecondary",104590,1.8,4100,14500,231800,Master's degree,None,1.0,3.8,2.8,5.6,5.3,4.9
+11-9031,"Education and childcare administrators, preschool and daycare",59300,-3.1,-2900,5200,91900,Bachelor's degree,None,1.2,2.9,2.8,6.5,4.8,4.5
+25-1081,"Education teachers, postsecondary",75350,2.5,1900,5300,77200,Doctoral or professional degree,None,2.7,4.8,3.5,7.0,2.7,3.6
+21-1012,"Educational, guidance, and career counselors and advisors",64330,2.9,11400,27800,389500,Master's degree,None,1.0,3.3,3.1,7.0,3.9,4.1
+49-2092,"Electric motor, power tool, and related repairers",56210,4.4,700,1400,16100,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.7,1.0,1.2,1.0,4.2
+17-3023,Electrical and electronic engineering technologists and technicians,78190,2.4,2300,8100,96900,Associate's degree,None,6.3,5.2,1.8,1.8,1.3,5.0
+17-3012,Electrical and electronics drafters,76870,-3.4,-600,1400,18900,Associate's degree,None,5.6,3.4,3.1,1.3,1.9,5.5
+49-2093,"Electrical and electronics installers and repairers, transportation equipment",84890,5.4,400,500,6600,Postsecondary nondegree award,Moderate-term on-the-job training,7.0,3.4,1.0,1.2,1.0,4.8
+49-2094,"Electrical and electronics repairers, commercial and industrial equipment",74090,0.3,200,4700,65500,Postsecondary nondegree award,Long-term on-the-job training,7.0,3.8,1.0,1.0,1.4,5.3
+49-2095,"Electrical and electronics repairers, powerhouse, substation, and relay",103020,9.7,2000,1800,20900,Postsecondary nondegree award,Moderate-term on-the-job training,7.0,3.5,1.0,1.1,1.3,5.3
+17-2071,Electrical engineers,120630,9.9,19800,11400,199700,Bachelor's degree,None,6.0,5.4,2.1,1.7,2.4,4.4
+49-9051,Electrical power-line installers and repairers,95320,10.3,13600,10900,131900,High school diploma or equivalent,Long-term on-the-job training,7.0,2.7,1.0,1.3,1.8,3.8
+51-2028,"Electrical, electronic, and electromechanical assemblers, except coil winders, tapers, and finishers",45850,5.0,12400,25900,246300,High school diploma or equivalent,Moderate-term on-the-job training,7.0,3.3,1.7,1.2,1.0,4.0
+47-2111,Electricians,63190,9.2,75900,72700,821000,High school diploma or equivalent,Apprenticeship,7.0,2.7,1.2,1.3,1.8,4.1
+17-3024,Electro-mechanical and mechatronics technologists and technicians,73900,2.6,400,1400,15700,Associate's degree,None,7.0,4.4,1.4,1.0,1.0,4.6
+49-2096,"Electronic equipment installers and repairers, motor vehicles",48420,-14.5,-1300,400,8600,High school diploma or equivalent,Moderate-term on-the-job training,7.0,3.4,1.0,1.3,1.0,4.3
+17-2072,"Electronics engineers, except computer",130220,3.7,3600,4900,98200,Bachelor's degree,None,6.2,5.8,2.0,1.6,1.6,4.7
+25-2021,"Elementary school teachers, except special education",63970,-0.4,-5800,87500,1419300,Bachelor's degree,None,2.6,3.4,3.9,7.0,2.6,3.8
+47-4021,Elevator and escalator installers and repairers,109910,5.7,1400,1900,24700,High school diploma or equivalent,Apprenticeship,7.0,2.4,1.0,1.4,1.2,3.9
+43-4061,"Eligibility interviewers, government programs",54210,1.6,2600,12700,162800,High school diploma or equivalent,Moderate-term on-the-job training,1.0,2.4,1.0,4.5,3.9,6.3
+39-4011,Embalmers,58780,0.7,0,700,3900,Associate's degree,Long-term on-the-job training,5.8,2.6,1.6,3.4,2.6,3.8
+11-9161,Emergency management directors,93330,3.9,500,1100,14000,Bachelor's degree,None,3.5,4.5,1.8,4.0,5.1,4.7
+29-2042,Emergency medical technicians,44470,5.8,10600,13800,181900,Postsecondary nondegree award,None,5.5,4.6,1.0,5.6,1.6,3.8
+29-1214,Emergency medicine physicians,335550,3.2,1100,900,34900,Doctoral or professional degree,Internship/residency,4.2,5.6,1.0,5.6,2.7,4.2
+51-2031,Engine and other machine assemblers,53710,-17.0,-5700,2100,33500,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.7,1.2,1.0,1.1,4.4
+25-1032,"Engineering teachers, postsecondary",109270,7.8,3900,3900,50900,Doctoral or professional degree,None,4.8,5.4,3.2,5.8,2.0,3.4
+17-3029,"Engineering technologists and technicians, except drafters, all other",78350,2.8,1700,5400,62400,Associate's degree,None,6.4,5.0,1.3,1.4,1.0,4.6
+17-2199,"Engineers, all other",122930,3.7,6200,8800,166700,Bachelor's degree,None,5.2,4.7,2.0,2.2,3.1,4.4
+25-1123,"English language and literature teachers, postsecondary",78760,0.0,0,4500,69300,Doctoral or professional degree,None,2.3,4.8,4.2,7.0,2.4,3.5
+11-9072,"Entertainment and recreation managers, except gambling",79520,6.0,2700,5100,43900,Bachelor's degree,None,3.4,2.0,2.0,3.9,6.2,5.0
+17-3025,Environmental engineering technologists and technicians,59920,3.1,400,1100,12500,Associate's degree,None,6.3,5.9,1.7,1.5,1.3,4.8
+17-2081,Environmental engineers,107110,6.3,2400,2300,39100,Bachelor's degree,None,5.2,6.1,2.0,2.2,3.2,4.6
+19-4042,"Environmental science and protection technicians, including health",55090,6.9,2500,5300,36400,Associate's degree,None,5.8,5.6,1.2,1.9,1.4,4.9
+25-1053,"Environmental science teachers, postsecondary",94980,2.7,200,600,8400,Doctoral or professional degree,None,3.7,6.3,3.4,6.2,2.5,3.4
+19-2041,"Environmental scientists and specialists, including health",82220,6.1,5700,7300,93400,Bachelor's degree,None,4.8,7.0,1.9,2.8,2.6,4.3
+19-1041,Epidemiologists,87220,18.7,2400,800,12800,Master's degree,None,2.8,7.0,2.2,4.1,2.4,3.6
+51-9194,Etchers and engravers,43310,-0.7,-100,800,8900,High school diploma or equivalent,Moderate-term on-the-job training,6.5,2.4,3.8,1.4,1.0,3.4
+47-5022,"Excavating and loading machine and dragline operators, surface mining",57430,1.0,400,2400,34700,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.4,1.0,1.0,1.0,3.6
+43-6011,Executive secretaries and executive administrative assistants,76590,0.0,-100,43300,489300,High school diploma or equivalent,None,1.3,1.9,1.4,3.9,5.5,6.4
+29-1128,Exercise physiologists,59460,12.8,2700,1400,21200,Bachelor's degree,None,5.3,4.9,1.5,4.7,3.0,3.8
+39-9031,Exercise trainers and group fitness instructors,47160,7.3,28500,68000,388400,High school diploma or equivalent,Short-term on-the-job training,5.2,2.7,2.4,5.6,3.5,3.0
+47-5032,"Explosives workers, ordnance handling experts, and blasters",61390,0.0,0,400,5200,High school diploma or equivalent,Long-term on-the-job training,6.9,3.8,1.2,1.3,1.8,4.2
+51-4021,"Extruding and drawing machine setters, operators, and tenders, metal and plastic",47720,0.7,400,5400,60900,High school diploma or equivalent,Moderate-term on-the-job training,6.7,2.2,1.4,1.1,1.0,4.3
+51-6091,"Extruding and forming machine setters, operators, and tenders, synthetic and glass fibers",46350,-3.3,-400,1100,13500,High school diploma or equivalent,Moderate-term on-the-job training,6.5,2.2,1.3,1.2,1.4,4.0
+51-9041,"Extruding, forming, pressing, and compacting machine setters, operators, and tenders",45760,1.5,900,5200,58300,High school diploma or equivalent,Moderate-term on-the-job training,6.5,2.2,1.3,1.0,1.2,4.3
+51-6092,Fabric and apparel patternmakers,62750,-15.0,-500,200,3000,High school diploma or equivalent,Moderate-term on-the-job training,5.6,1.3,5.4,1.3,1.4,4.2
+11-3013,Facilities managers,106660,4.6,7600,14200,165900,Bachelor's degree,None,4.2,2.6,1.6,3.6,5.4,5.4
+45-4021,Fallers,52100,-9.9,-400,500,4300,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.5,1.1,1.9,1.6,3.3
+25-1192,"Family and consumer sciences teachers, postsecondary",75870,2.4,100,200,3400,Doctoral or professional degree,None,2.9,4.8,3.5,7.0,2.8,3.4
+29-1215,Family medicine physicians,244180,3.3,3700,2900,114300,Doctoral or professional degree,Internship/residency,3.8,6.1,1.4,6.2,2.3,4.0
+25-9021,Farm and home management educators,60220,-3.2,-300,800,9700,Master's degree,None,4.0,4.3,2.3,4.8,3.5,3.2
+49-3041,Farm equipment mechanics and service technicians,56550,10.7,4500,3700,41900,High school diploma or equivalent,Long-term on-the-job training,7.0,3.0,1.0,1.3,1.1,4.3
+13-1074,Farm labor contractors,58460,7.4,100,100,1900,No formal educational credential,Short-term on-the-job training,4.8,1.5,1.0,3.2,5.0,4.4
+11-9013,"Farmers, ranchers, and other agricultural managers",89900,-3.4,-26500,70800,788700,High school diploma or equivalent,None,5.2,2.7,1.1,2.6,5.5,4.5
+45-2092,"Farmworkers and laborers, crop, nursery, and greenhouse",35660,-2.4,-13200,72500,546800,No formal educational credential,Short-term on-the-job training,7.0,2.3,1.3,1.9,2.4,3.4
+45-2093,"Farmworkers, farm, ranch, and aquacultural animals",36670,-3.2,-6400,26600,202100,No formal educational credential,Short-term on-the-job training,6.8,2.7,1.4,2.5,1.9,3.0
+27-1022,Fashion designers,80960,0.1,0,2500,32700,Bachelor's degree,None,4.3,2.2,7.0,2.4,4.0,2.9
+35-3023,Fast food and counter workers,31200,5.8,223300,827400,3855900,No formal educational credential,Short-term on-the-job training,4.8,1.0,1.4,3.5,3.4,5.0
+47-4031,Fence erectors,47980,5.6,1700,2500,30600,No formal educational credential,Moderate-term on-the-job training,7.0,2.1,1.4,1.4,1.0,3.7
+51-2051,Fiberglass laminators and fabricators,46880,4.6,800,1700,16300,High school diploma or equivalent,Moderate-term on-the-job training,6.7,2.0,2.2,1.0,1.2,3.5
+43-4071,File clerks,43600,-15.8,-12000,5600,76200,High school diploma or equivalent,Short-term on-the-job training,2.4,1.3,1.0,2.0,1.8,7.0
+27-4032,Film and video editors,75420,3.7,1500,3100,39400,Bachelor's degree,None,3.1,1.9,5.6,2.0,3.1,3.8
+13-2051,Financial and investment analysts,102740,7.2,27100,24700,377200,Bachelor's degree,None,1.0,5.1,1.8,2.2,5.1,5.5
+13-2061,Financial examiners,94160,9.3,6500,4500,70000,Bachelor's degree,Long-term on-the-job training,1.3,3.6,1.0,2.5,4.6,6.4
+11-3031,Financial managers,166570,9.7,84900,65600,879700,Bachelor's degree,None,1.4,2.5,1.6,3.0,7.0,5.6
+13-2054,Financial risk specialists,117330,7.4,4900,4800,66000,Bachelor's degree,None,1.7,5.0,1.3,2.5,4.9,5.4
+13-2099,"Financial specialists, all other",81100,4.1,5600,9400,137800,Bachelor's degree,None,1.6,6.7,1.8,1.6,3.4,5.8
+27-1013,"Fine artists, including painters, sculptors, and illustrators",55490,-2.9,-800,2200,28900,Bachelor's degree,Long-term on-the-job training,4.0,2.7,7.0,2.3,2.4,2.3
+33-2021,Fire inspectors and investigators,75920,4.2,600,1600,14700,Postsecondary nondegree award,Moderate-term on-the-job training,5.5,4.3,1.0,2.6,3.3,5.2
+33-2011,Firefighters,59280,3.7,13100,26800,355300,Postsecondary nondegree award,Long-term on-the-job training,6.5,2.9,1.3,3.4,3.0,3.5
+47-1011,First-line supervisors of construction trades and extraction workers,79920,5.0,46100,67000,913300,High school diploma or equivalent,None,4.7,1.9,1.0,2.9,6.0,5.0
+33-1011,First-line supervisors of correctional officers,77970,-2.5,-1400,3700,56300,High school diploma or equivalent,None,3.6,1.8,1.0,4.5,6.3,5.1
+39-1014,"First-line supervisors of entertainment and recreation workers, except gambling services",48560,5.3,5800,10600,109300,High school diploma or equivalent,None,2.9,1.0,1.8,4.4,7.0,4.7
+45-1011,"First-line supervisors of farming, fishing, and forestry workers",59320,3.8,2200,7200,57600,High school diploma or equivalent,None,5.5,2.2,1.0,2.9,6.0,4.7
+33-1021,First-line supervisors of firefighting and prevention workers,93530,3.7,3800,6600,101600,Postsecondary nondegree award,Moderate-term on-the-job training,5.1,2.3,1.0,3.7,6.2,4.7
+35-1012,First-line supervisors of food preparation and serving workers,44080,5.4,67100,171500,1236400,High school diploma or equivalent,None,4.6,1.4,1.2,3.4,6.4,4.7
+39-1013,First-line supervisors of gambling services workers,63820,3.5,1000,2600,27200,High school diploma or equivalent,None,3.7,1.0,1.0,3.0,5.9,5.5
+37-1011,First-line supervisors of housekeeping and janitorial workers,49100,3.2,8400,30800,265200,High school diploma or equivalent,None,4.1,1.4,1.0,3.6,5.7,5.4
+37-1012,"First-line supervisors of landscaping, lawn service, and groundskeeping workers",58430,4.0,9700,23900,243300,High school diploma or equivalent,None,4.6,1.8,1.0,3.0,6.1,5.2
+49-1011,"First-line supervisors of mechanics, installers, and repairers",79860,4.1,25500,48900,629000,High school diploma or equivalent,None,4.1,1.7,1.0,3.6,6.0,4.8
+41-1012,First-line supervisors of non-retail sales workers,87520,0.5,1700,21700,311900,High school diploma or equivalent,None,1.7,1.1,1.0,4.1,7.0,5.3
+43-1011,First-line supervisors of office and administrative support workers,69500,0.1,900,127400,1506100,High school diploma or equivalent,None,1.6,1.4,1.0,4.3,6.9,5.7
+39-1022,First-line supervisors of personal service workers,48590,6.3,7700,12000,122500,High school diploma or equivalent,None,3.4,1.1,1.1,4.0,6.8,5.1
+33-1012,First-line supervisors of police and detectives,106040,3.3,5200,10600,160200,High school diploma or equivalent,Moderate-term on-the-job training,3.4,2.3,1.0,3.8,6.9,5.1
+51-1011,First-line supervisors of production and operating workers,74450,1.8,12400,61000,679900,High school diploma or equivalent,None,4.3,1.6,1.0,2.9,6.3,5.0
+41-1011,First-line supervisors of retail sales workers,48520,-3.7,-52500,113500,1419800,High school diploma or equivalent,None,2.8,1.1,1.0,3.6,7.0,5.6
+33-1091,First-line supervisors of security workers,55940,3.7,3000,6800,82700,High school diploma or equivalent,None,4.4,1.8,1.0,3.6,6.0,5.1
+53-1047,"First-line supervisors of transportation and material moving workers, except aircraft cargo handling supervisors",62890,3.0,18800,54900,621500,High school diploma or equivalent,None,4.8,1.8,1.0,2.6,5.2,4.8
+33-3031,Fish and game wardens,74060,-5.7,-400,500,6200,Bachelor's degree,Moderate-term on-the-job training,6.4,3.9,1.0,2.4,3.0,4.2
+45-3031,Fishing and hunting workers,,-4.2,-1200,3300,28200,No formal educational credential,Moderate-term on-the-job training,7.0,2.3,1.1,1.0,2.0,3.3
+53-2031,Flight attendants,63580,8.8,11800,18500,133700,High school diploma or equivalent,Moderate-term on-the-job training,4.0,2.0,1.3,4.2,3.6,4.4
+47-2042,"Floor layers, except carpet, wood, and hard tiles",56460,9.0,2700,2200,29800,No formal educational credential,Moderate-term on-the-job training,7.0,1.4,1.8,1.6,1.0,3.7
+47-2043,Floor sanders and finishers,50440,1.4,100,300,4700,No formal educational credential,Moderate-term on-the-job training,7.0,1.4,1.4,1.4,1.5,3.3
+27-1023,Floral designers,37360,-5.6,-2500,5200,45200,High school diploma or equivalent,Moderate-term on-the-job training,5.1,1.6,4.4,2.4,3.7,3.9
+51-3091,"Food and tobacco roasting, baking, and drying machine operators and tenders",44810,0.4,100,2500,21600,No formal educational credential,Moderate-term on-the-job training,6.9,1.6,1.1,1.3,1.8,4.2
+51-3092,Food batchmakers,42290,6.5,11400,23100,176800,High school diploma or equivalent,Moderate-term on-the-job training,6.1,2.1,1.9,1.5,2.6,4.6
+51-3093,Food cooking machine operators and tenders,41590,-0.3,-100,3700,31200,High school diploma or equivalent,Moderate-term on-the-job training,6.8,2.0,1.2,1.3,1.7,4.7
+35-2021,Food preparation workers,35320,-3.0,-27200,135700,908500,No formal educational credential,Short-term on-the-job training,6.4,1.4,1.9,2.7,2.2,4.2
+19-4013,Food science technicians,52130,4.8,1000,3000,20800,Associate's degree,Moderate-term on-the-job training,5.6,4.5,1.3,1.7,2.0,5.0
+19-1012,Food scientists and technologists,88720,6.2,900,1000,14100,Bachelor's degree,None,5.0,5.7,2.4,2.2,2.6,4.0
+35-3041,"Food servers, nonrestaurant",35360,4.5,13300,48800,296300,No formal educational credential,Short-term on-the-job training,4.8,1.5,2.1,4.2,2.8,3.9
+11-9051,Food service managers,69390,5.8,19900,38800,344300,High school diploma or equivalent,Short-term on-the-job training,4.2,2.0,1.6,3.5,6.0,5.1
+25-1124,"Foreign language and literature teachers, postsecondary",79350,0.2,100,1600,24600,Doctoral or professional degree,None,2.1,4.5,4.1,7.0,2.5,3.5
+19-4092,Forensic science technicians,72060,13.3,2700,2800,20100,Bachelor's degree,Moderate-term on-the-job training,5.2,5.9,1.8,1.5,1.6,5.0
+19-4071,Forest and conservation technicians,54560,-2.1,-700,3800,32800,Associate's degree,None,6.5,4.4,1.0,2.8,2.5,4.7
+45-4011,Forest and conservation workers,43680,-1.5,-200,2200,14700,High school diploma or equivalent,Moderate-term on-the-job training,7.0,3.3,1.0,2.7,3.0,4.1
+33-2022,Forest fire inspectors and prevention specialists,56870,13.1,400,400,3000,High school diploma or equivalent,Moderate-term on-the-job training,6.4,3.6,1.1,3.2,3.4,4.6
+19-1032,Foresters,76400,2.2,300,900,13200,Bachelor's degree,None,5.3,4.5,1.2,2.3,3.8,4.4
+25-1043,"Forestry and conservation science teachers, postsecondary",101420,2.8,100,100,1800,Doctoral or professional degree,None,4.0,5.9,3.2,6.5,2.4,3.3
+51-4022,"Forging machine setters, operators, and tenders, metal and plastic",49030,-17.2,-1500,600,8900,High school diploma or equivalent,Moderate-term on-the-job training,6.7,2.6,1.0,1.0,1.2,4.4
+51-4071,Foundry mold and coremakers,48110,-23.0,-2900,800,12700,High school diploma or equivalent,Moderate-term on-the-job training,6.8,2.3,2.1,1.0,1.0,3.5
+13-1131,Fundraisers,72550,5.5,7800,10000,140900,Bachelor's degree,None,1.0,2.0,3.2,4.2,6.0,4.1
+11-2033,Fundraising managers,125470,5.4,2600,3700,48800,Bachelor's degree,None,1.0,2.4,2.6,3.8,7.0,4.8
+39-4021,Funeral attendants,35680,2.6,800,5400,31300,High school diploma or equivalent,Short-term on-the-job training,5.0,1.1,1.8,3.9,3.7,4.3
+11-9171,Funeral home managers,78790,4.1,1400,2600,34800,Associate's degree,None,2.8,2.3,1.9,4.4,6.4,4.6
+51-9051,"Furnace, kiln, oven, drier, and kettle operators and tenders",48040,2.6,400,1800,14500,High school diploma or equivalent,Moderate-term on-the-job training,6.8,2.1,1.0,1.3,1.2,4.4
+51-7021,Furniture finishers,44540,-3.5,-600,1500,15900,High school diploma or equivalent,Short-term on-the-job training,7.0,1.4,2.9,1.2,1.0,2.9
+39-3012,Gambling and sports book writers and runners,34980,1.8,200,1400,9600,High school diploma or equivalent,Short-term on-the-job training,2.8,1.0,1.0,2.9,5.0,6.0
+43-3041,Gambling cage workers,37580,-3.1,-500,1200,15000,High school diploma or equivalent,Short-term on-the-job training,2.9,1.0,1.0,2.9,4.7,6.0
+41-2012,Gambling change persons and booth cashiers,36220,-1.9,-400,3900,22000,No formal educational credential,Short-term on-the-job training,3.1,1.0,1.1,2.4,4.2,6.4
+39-3011,Gambling dealers,34320,3.4,3000,13300,88900,High school diploma or equivalent,Short-term on-the-job training,3.7,1.0,1.1,2.2,5.2,5.5
+11-9071,Gambling managers,93220,3.6,200,600,5600,High school diploma or equivalent,None,2.8,1.4,1.1,2.9,6.7,5.5
+33-9031,Gambling surveillance officers and gambling investigators,43370,-1.8,-200,1100,9800,High school diploma or equivalent,Moderate-term on-the-job training,4.1,2.2,1.0,2.2,4.8,5.6
+53-7071,Gas compressor and gas pumping station operators,77320,2.1,100,300,3500,High school diploma or equivalent,Moderate-term on-the-job training,6.3,2.3,1.0,1.5,1.5,4.8
+51-8092,Gas plant operators,87820,-6.0,-1100,1400,18200,High school diploma or equivalent,Long-term on-the-job training,6.6,2.6,1.0,1.5,2.3,5.2
+11-1021,General and operations managers,105770,5.0,181300,285000,3599000,Bachelor's degree,None,2.2,2.4,1.3,3.4,7.0,5.3
+29-1216,General internal medicine physicians,256560,4.0,2900,1900,73100,Doctoral or professional degree,Internship/residency,4.4,6.8,1.4,6.1,2.1,3.6
+29-9092,Genetic counselors,100040,10.4,400,300,4200,Master's degree,None,1.7,5.9,2.3,5.4,2.7,3.9
+19-3092,Geographers,102040,-2.1,0,100,1500,Bachelor's degree,None,5.1,6.7,3.7,2.7,2.1,3.7
+25-1064,"Geography teachers, postsecondary",97590,2.7,100,300,4100,Doctoral or professional degree,None,3.2,5.6,3.7,6.8,2.6,3.7
+19-4043,"Geological technicians, except hydrologic technicians",53350,3.6,300,1000,7300,Associate's degree,Moderate-term on-the-job training,5.6,5.2,1.3,1.5,1.1,5.3
+19-2042,"Geoscientists, except hydrologists and geographers",101920,5.1,1300,1800,25400,Bachelor's degree,None,5.6,7.0,2.7,2.2,1.6,4.2
+47-2121,Glaziers,57080,1.9,1100,3900,59200,High school diploma or equivalent,Apprenticeship,6.3,2.1,2.3,1.7,1.7,3.6
+45-2041,"Graders and sorters, agricultural products",35730,-3.4,-1500,5800,45400,No formal educational credential,Short-term on-the-job training,5.6,2.5,1.7,1.5,2.2,5.0
+27-1024,Graphic designers,62960,-1.7,-4200,16000,253100,Bachelor's degree,None,3.4,2.9,7.0,2.2,3.4,3.9
+51-9022,"Grinding and polishing workers, hand",42660,-19.2,-2100,700,10800,No formal educational credential,Moderate-term on-the-job training,7.0,1.5,2.0,1.1,1.0,3.2
+51-4033,"Grinding, lapping, polishing, and buffing machine tool setters, operators, and tenders, metal and plastic",46550,-10.8,-7400,4500,68500,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.1,1.2,1.0,1.0,3.9
+39-5012,"Hairdressers, hairstylists, and cosmetologists",35790,7.7,45900,73400,595000,Postsecondary nondegree award,None,5.4,1.5,3.2,3.7,3.2,3.9
+47-4041,Hazardous materials removal workers,49450,1.5,800,4300,52700,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.6,1.0,1.5,1.2,4.4
+17-2111,"Health and safety engineers, except mining safety engineers and inspectors",115160,5.4,1200,1200,22300,Bachelor's degree,None,5.4,5.6,1.0,2.2,2.3,4.7
+21-1091,Health education specialists,64070,5.6,3900,6900,70400,Bachelor's degree,None,1.7,5.3,2.5,6.2,3.2,4.0
+29-9021,Health information technologists and medical registrars,68020,15.9,6700,3000,42000,Associate's degree,None,2.6,5.2,1.2,3.8,2.2,6.0
+25-1071,"Health specialties teachers, postsecondary",107310,17.9,49900,24900,278400,Doctoral or professional degree,None,3.3,5.4,3.0,7.0,2.0,3.5
+29-2099,"Health technologists and technicians, all other",50290,5.9,10900,12400,185600,Postsecondary nondegree award,None,5.3,5.8,1.4,3.7,1.4,4.5
+29-1299,"Healthcare diagnosing or treating practitioners, all other",115210,5.5,2200,1900,39600,Master's degree,None,4.5,5.9,1.8,5.7,2.0,3.2
+29-9099,"Healthcare practitioners and technical workers, all other",65790,5.1,2000,2200,39100,Postsecondary nondegree award,None,4.0,3.5,1.9,6.0,2.7,3.3
+21-1022,Healthcare social workers,67880,8.5,16500,16900,194800,Master's degree,Internship/residency,2.0,4.2,2.3,6.9,2.6,3.1
+31-9099,"Healthcare support workers, all other",48430,4.8,5500,14100,113900,High school diploma or equivalent,None,2.5,4.4,2.6,5.5,1.5,5.0
+29-2092,Hearing aid specialists,65160,19.4,2200,900,11200,High school diploma or equivalent,Moderate-term on-the-job training,3.9,4.4,1.7,4.6,1.7,4.4
+51-4191,"Heat treating equipment setters, operators, and tenders, metal and plastic",48750,-9.5,-1400,1100,14400,High school diploma or equivalent,Moderate-term on-the-job training,6.8,2.2,1.0,1.6,1.0,4.1
+49-9021,"Heating, air conditioning, and refrigeration mechanics and installers",61010,10.9,48200,40600,440900,Postsecondary nondegree award,Long-term on-the-job training,7.0,2.8,1.0,1.5,1.2,4.3
+53-3032,Heavy and tractor-trailer truck drivers,58640,3.8,83800,214500,2221200,Postsecondary nondegree award,Short-term on-the-job training,7.0,1.9,1.0,1.3,1.3,4.1
+47-3011,"Helpers--brickmasons, blockmasons, stonemasons, and tile and marble setters",47550,-11.7,-1700,1100,14100,No formal educational credential,Short-term on-the-job training,7.0,1.4,1.6,1.9,1.0,3.3
+47-3012,Helpers--carpenters,43780,-1.7,-400,2000,21900,No formal educational credential,Short-term on-the-job training,6.9,1.3,1.4,2.1,1.6,3.5
+47-3013,Helpers--electricians,42670,0.6,400,6100,65000,High school diploma or equivalent,Short-term on-the-job training,7.0,2.2,1.0,2.0,1.0,3.9
+47-5081,Helpers--extraction workers,47730,1.7,100,700,7100,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.1,1.0,1.8,1.6,3.7
+49-9098,"Helpers--installation, maintenance, and repair workers",39630,5.3,5100,13600,97100,High school diploma or equivalent,Short-term on-the-job training,7.0,2.0,1.1,1.8,1.6,4.0
+47-3014,"Helpers--painters, paperhangers, plasterers, and stucco masons",40470,1.5,100,700,7600,No formal educational credential,Short-term on-the-job training,6.5,1.1,1.8,2.4,1.4,3.5
+47-3015,"Helpers--pipelayers, plumbers, pipefitters, and steamfitters",42360,2.4,1100,4400,45300,High school diploma or equivalent,Short-term on-the-job training,7.0,1.4,1.0,1.9,1.2,3.7
+51-9198,Helpers--production workers,39070,-8.2,-13800,20900,167400,High school diploma or equivalent,Short-term on-the-job training,6.5,1.3,1.1,1.7,1.9,4.4
+47-3016,Helpers--roofers,44160,-0.1,0,600,6100,No formal educational credential,Short-term on-the-job training,7.0,1.0,1.0,2.0,1.4,3.6
+47-4051,Highway maintenance workers,50260,3.4,5500,11800,161800,High school diploma or equivalent,Moderate-term on-the-job training,7.0,1.7,1.0,1.8,1.5,3.5
+19-3093,Historians,76750,3.0,100,300,3800,Master's degree,None,2.4,5.3,3.7,3.2,2.4,4.9
+25-1125,"History teachers, postsecondary",83820,0.0,0,1500,23200,Doctoral or professional degree,None,2.8,5.4,4.0,7.0,2.6,3.4
+53-7041,Hoist and winch operators,56450,0.2,0,300,3200,No formal educational credential,Short-term on-the-job training,6.9,1.6,1.1,1.4,1.4,3.3
+49-9031,Home appliance repairers,50990,1.9,800,2800,40500,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.3,1.2,1.6,1.4,4.8
+31-1120,Home health and personal care aides,35800,18.1,847300,760500,4677100,High school diploma or equivalent,Short-term on-the-job training,4.2,3.2,1.5,6.3,1.8,3.5
+35-9031,"Hosts and hostesses, restaurant, lounge, and coffee shop",31200,3.4,15300,107100,444200,No formal educational credential,Short-term on-the-job training,3.2,1.0,1.7,5.2,4.4,4.1
+43-4081,"Hotel, motel, and resort desk clerks",35070,1.8,4900,35500,264600,High school diploma or equivalent,Short-term on-the-job training,2.6,1.0,1.4,4.5,3.8,5.7
+43-4161,"Human resources assistants, except payroll and timekeeping",50610,-6.2,-6000,7900,96500,Associate's degree,None,1.4,1.4,1.0,3.2,3.9,7.0
+11-3121,Human resources managers,149280,5.5,12500,16800,224900,Bachelor's degree,None,1.3,2.3,1.5,3.9,7.0,5.5
+13-1071,Human resources specialists,75940,6.4,60100,73700,939700,Bachelor's degree,None,1.0,2.5,1.4,3.8,5.7,5.5
+19-4044,Hydrologic technicians,64790,-1.3,0,400,3000,Associate's degree,Moderate-term on-the-job training,5.5,4.9,1.0,1.7,1.5,5.3
+19-2043,Hydrologists,96600,1.5,100,400,6300,Bachelor's degree,None,5.8,6.4,1.6,2.1,2.3,4.3
+17-3026,Industrial engineering technologists and technicians,66120,3.1,2400,6600,76700,Associate's degree,None,5.3,5.1,1.2,1.4,2.3,5.2
+17-2112,Industrial engineers,102440,12.4,45400,23100,365100,Bachelor's degree,None,5.0,5.0,1.6,1.4,3.3,5.4
+49-9041,Industrial machinery mechanics,64520,17.8,79700,44400,446900,High school diploma or equivalent,Long-term on-the-job training,7.0,3.0,1.0,1.0,1.2,4.3
+11-3051,Industrial production managers,126060,2.6,6500,17000,252100,Bachelor's degree,None,4.0,2.9,1.4,1.8,6.0,5.2
+53-7051,Industrial truck and tractor operators,46420,1.5,11100,64700,765200,No formal educational credential,Short-term on-the-job training,7.0,1.8,1.0,1.1,1.2,3.7
+19-3032,Industrial-organizational psychologists,193950,6.5,300,300,4000,Master's degree,Internship/residency,1.0,5.3,3.1,4.0,4.7,4.3
+15-1212,Information security analysts,129180,21.0,40600,14100,192900,Bachelor's degree,None,3.6,5.4,1.3,2.1,2.8,6.1
+51-9061,"Inspectors, testers, sorters, samplers, and weighers",48570,2.5,15200,66700,602000,High school diploma or equivalent,Moderate-term on-the-job training,5.7,3.4,1.0,1.0,1.4,5.4
+49-9099,"Installation, maintenance, and repair workers, all other",49230,2.6,5400,18300,205200,High school diploma or equivalent,Moderate-term on-the-job training,6.4,3.4,1.0,1.7,1.8,5.0
+25-9031,Instructional coordinators,77440,1.6,4100,23100,248700,Master's degree,None,1.6,4.0,3.6,6.2,4.3,4.0
+47-2131,"Insulation workers, floor, ceiling, and wall",49120,2.4,1100,3000,45100,No formal educational credential,Short-term on-the-job training,6.8,1.8,1.3,1.0,1.0,4.0
+47-2132,"Insulation workers, mechanical",58340,5.1,1400,1800,26700,High school diploma or equivalent,Apprenticeship,6.9,2.4,1.0,1.2,1.0,4.2
+13-1032,"Insurance appraisers, auto damage",78240,-8.7,-1200,700,13500,Postsecondary nondegree award,Moderate-term on-the-job training,5.2,3.0,1.2,1.6,3.5,5.4
+43-9041,Insurance claims and policy processing clerks,49230,-1.9,-4400,17500,239100,High school diploma or equivalent,Moderate-term on-the-job training,1.2,2.4,1.0,2.6,3.9,7.0
+41-3021,Insurance sales agents,62280,3.3,18800,43100,572600,High school diploma or equivalent,Moderate-term on-the-job training,1.0,2.2,1.1,3.7,6.0,5.5
+13-2053,Insurance underwriters,81370,-3.8,-4800,6800,125600,Bachelor's degree,Moderate-term on-the-job training,1.7,3.6,1.0,2.8,4.5,6.2
+27-1025,Interior designers,67190,2.7,2600,7700,97100,Bachelor's degree,None,4.1,3.1,5.6,2.7,3.7,3.8
+27-3091,Interpreters and translators,60170,2.0,1500,6000,73900,Bachelor's degree,None,1.9,3.2,4.3,3.5,1.9,4.8
+43-4111,"Interviewers, except eligibility and loan",45920,-10.4,-16000,13200,153600,High school diploma or equivalent,Short-term on-the-job training,1.0,1.9,1.4,4.1,3.7,6.0
+37-2011,"Janitors and cleaners, except maids and housekeeping cleaners",36840,2.2,53600,321800,2432600,No formal educational credential,Short-term on-the-job training,6.7,1.2,1.0,2.1,1.7,4.6
+51-9071,Jewelers and precious stone and metal workers,52540,-3.2,-1100,3700,32800,High school diploma or equivalent,Long-term on-the-job training,6.6,2.6,3.7,1.0,1.5,3.4
+23-1023,"Judges, magistrate judges, and magistrates",153990,2.8,700,800,25300,Doctoral or professional degree,Short-term on-the-job training,2.3,3.8,2.2,4.0,5.3,4.1
+23-1012,Judicial law clerks,64920,2.8,400,1500,14000,Doctoral or professional degree,None,1.6,4.0,2.1,3.4,4.5,5.1
+25-2012,"Kindergarten teachers, except special education",62680,-0.3,-300,11900,111200,Bachelor's degree,None,2.7,3.1,4.0,7.0,2.5,3.8
+13-1075,Labor relations specialists,95420,2.1,1400,4800,66300,Bachelor's degree,None,1.3,3.1,1.7,3.7,5.6,4.6
+53-7062,"Laborers and freight, stock, and material movers, hand",40240,1.8,51600,340500,2940300,No formal educational credential,Short-term on-the-job training,6.0,1.1,1.0,1.5,2.0,4.9
+17-1012,Landscape architects,79870,4.4,1000,1700,23500,Bachelor's degree,Internship/residency,5.4,4.7,4.7,2.7,3.6,3.7
+37-3011,Landscaping and groundskeeping workers,39150,4.7,55600,149500,1188600,No formal educational credential,Short-term on-the-job training,7.0,1.6,1.9,1.4,1.8,3.4
+51-4034,"Lathe and turning machine tool setters, operators, and tenders, metal and plastic",50620,-11.3,-1900,1400,16700,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.1,1.0,1.0,1.0,4.3
+51-6011,Laundry and dry-cleaning workers,34890,4.3,8700,28200,204900,No formal educational credential,Short-term on-the-job training,6.4,1.0,1.2,1.4,1.5,4.3
+25-1112,"Law teachers, postsecondary",128500,2.6,700,1800,25800,Doctoral or professional degree,None,2.4,5.4,3.4,6.5,3.5,3.7
+23-1011,Lawyers,159670,4.7,40600,28700,863700,Doctoral or professional degree,None,1.1,4.4,2.4,3.5,5.5,4.6
+51-4192,"Layout workers, metal and plastic",63870,-3.4,-200,500,6200,High school diploma or equivalent,Moderate-term on-the-job training,6.5,2.8,2.9,1.0,1.0,3.9
+43-6012,Legal secretaries and administrative assistants,55570,-5.2,-8300,18100,157600,High school diploma or equivalent,Moderate-term on-the-job training,1.4,2.9,1.6,3.2,4.4,6.7
+25-4022,Librarians and media collections specialists,68270,2.6,3600,12600,142300,Master's degree,None,2.3,3.6,2.6,4.0,2.8,5.8
+43-4121,"Library assistants, clerical",36910,-6.4,-5700,12300,89500,High school diploma or equivalent,Short-term on-the-job training,2.9,2.0,1.3,3.8,2.2,6.9
+25-1082,"Library science teachers, postsecondary",80340,2.7,100,300,4500,Doctoral or professional degree,None,2.9,5.4,3.3,6.3,2.2,4.2
+25-4031,Library technicians,44580,-6.4,-4600,10800,72800,Postsecondary nondegree award,None,3.1,2.7,1.6,4.1,1.9,6.5
+29-2061,Licensed practical and licensed vocational nurses,64400,3.0,19700,51800,666900,Postsecondary nondegree award,None,4.6,3.7,1.0,5.5,2.1,4.6
+19-4099,"Life, physical, and social science technicians, all other",62280,4.4,3900,11200,89500,Associate's degree,None,4.1,4.9,1.0,1.2,2.6,6.0
+33-9092,"Lifeguards, ski patrol, and other recreational protective service workers",33580,5.5,8900,45400,162000,No formal educational credential,Short-term on-the-job training,6.3,2.4,1.0,4.2,2.9,3.4
+53-3033,Light truck drivers,44860,6.3,67800,107200,1068500,High school diploma or equivalent,Short-term on-the-job training,6.9,1.5,1.0,1.4,2.1,4.4
+27-4015,Lighting technicians,68060,-4.8,-500,600,9900,Postsecondary nondegree award,Short-term on-the-job training,7.0,2.0,2.4,1.2,2.0,4.1
+47-5044,"Loading and moving machine operators, underground mining",74500,-15.8,-900,400,5900,No formal educational credential,Short-term on-the-job training,7.0,2.2,1.0,1.0,1.0,3.7
+43-4131,Loan interviewers and clerks,50020,-2.4,-4100,10500,169100,High school diploma or equivalent,Short-term on-the-job training,1.0,2.2,1.0,3.4,4.6,6.9
+13-2072,Loan officers,76690,1.1,3100,17100,283000,Bachelor's degree,Moderate-term on-the-job training,1.4,2.3,1.0,3.6,5.0,6.1
+39-3093,"Locker room, coatroom, and dressing room attendants",36300,6.4,1000,4000,16000,High school diploma or equivalent,Short-term on-the-job training,4.2,1.0,1.6,4.1,2.5,5.6
+49-9094,Locksmiths and safe repairers,51320,-11.7,-2200,1200,18700,High school diploma or equivalent,Long-term on-the-job training,6.1,2.1,1.0,1.6,1.4,5.0
+53-4011,Locomotive engineers,81410,0.5,100,2000,27400,High school diploma or equivalent,Moderate-term on-the-job training,7.0,3.5,1.0,1.8,1.9,4.6
+11-9081,Lodging managers,69250,3.8,2100,5500,54800,High school diploma or equivalent,None,2.7,1.1,1.4,4.3,6.2,5.2
+45-4023,Log graders and scalers,46330,-2.2,-100,600,4400,High school diploma or equivalent,Moderate-term on-the-job training,5.0,2.4,1.0,1.1,1.8,6.3
+45-4022,Logging equipment operators,49740,-3.8,-1100,3700,29300,High school diploma or equivalent,Moderate-term on-the-job training,6.8,1.8,1.0,1.1,1.1,4.4
+13-1081,Logisticians,82320,17.6,44900,26600,255100,Bachelor's degree,None,2.4,3.8,1.1,2.3,5.0,5.4
+53-7063,Machine feeders and offbearers,41220,-13.1,-5500,4000,41800,No formal educational credential,Short-term on-the-job training,7.0,2.1,1.0,1.0,1.0,4.5
+51-4041,Machinists,58750,1.0,3000,26100,288300,High school diploma or equivalent,Long-term on-the-job training,7.0,3.7,2.0,1.2,1.2,4.4
+29-2035,Magnetic resonance imaging technologists,95480,7.7,3400,2300,43900,Associate's degree,None,5.5,4.8,1.0,3.5,1.3,4.9
+37-2012,Maids and housekeeping cleaners,35510,0.6,7400,175500,1332100,No formal educational credential,Short-term on-the-job training,6.1,1.0,1.4,2.5,1.5,4.6
+43-9051,"Mail clerks and mail machine operators, except postal service",39280,-7.2,-4100,4700,57800,High school diploma or equivalent,Short-term on-the-job training,4.0,1.0,1.0,2.0,2.1,6.5
+49-9071,"Maintenance and repair workers, general",49590,4.2,68600,148700,1621800,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.5,1.2,1.8,1.5,4.2
+49-9043,"Maintenance workers, machinery",60850,-1.9,-1200,4400,59700,High school diploma or equivalent,Long-term on-the-job training,7.0,2.0,1.0,1.0,1.2,4.2
+39-5091,"Makeup artists, theatrical and performance",97150,6.1,300,600,4300,Postsecondary nondegree award,None,4.3,1.4,6.7,3.0,3.1,3.0
+13-1111,Management analysts,101860,10.1,109200,94100,1077100,Bachelor's degree,None,1.4,5.4,1.6,2.8,4.8,6.0
+11-9199,"Managers, all other",141900,4.9,65600,100900,1338800,Bachelor's degree,None,1.9,3.0,1.3,2.6,6.6,5.7
+39-5092,Manicurists and pedicurists,35760,9.2,18600,21900,201800,Postsecondary nondegree award,None,5.6,1.3,2.3,3.1,2.4,3.7
+49-9095,Manufactured building and mobile home installers,45990,5.8,200,300,3500,High school diploma or equivalent,Short-term on-the-job training,6.8,1.9,1.5,1.7,1.2,3.9
+17-2121,Marine engineers and naval architects,112230,6.7,600,500,8400,Bachelor's degree,None,5.7,5.7,2.6,1.3,3.3,4.3
+13-1161,Market research analysts and marketing specialists,78760,7.0,66300,82000,952700,Bachelor's degree,None,1.1,4.6,2.6,2.5,5.5,4.6
+11-2021,Marketing managers,166790,6.9,29100,34000,421600,Bachelor's degree,None,1.0,2.9,2.4,2.8,7.0,4.7
+21-1013,Marriage and family therapists,66940,13.5,10300,6900,76300,Master's degree,Internship/residency,1.5,5.3,3.6,6.2,1.8,2.9
+31-9011,Massage therapists,58450,15.3,23700,20400,155400,Postsecondary nondegree award,None,4.8,3.8,2.2,5.8,2.1,2.7
+17-2131,Materials engineers,112860,7.5,1800,1300,23800,Bachelor's degree,None,5.9,5.8,2.5,1.4,2.1,4.1
+19-2032,Materials scientists,117790,8.3,700,600,8600,Bachelor's degree,None,5.8,6.6,2.2,1.4,1.9,4.2
+15-2099,"Mathematical science occupations, all other",81490,7.1,300,200,4000,Bachelor's degree,None,3.8,6.4,1.6,1.7,1.0,6.0
+25-1022,"Mathematical science teachers, postsecondary",79940,1.7,1000,3900,57100,Doctoral or professional degree,None,2.8,5.9,3.2,6.2,1.9,4.4
+15-2021,Mathematicians,126710,0.6,0,100,2200,Master's degree,None,3.2,7.0,3.2,2.0,1.1,5.0
+51-3022,"Meat, poultry, and fish cutters and trimmers",38300,5.7,8500,17000,149800,No formal educational credential,Short-term on-the-job training,7.0,1.8,1.0,1.4,1.4,3.9
+49-9011,Mechanical door repairers,55720,6.4,1800,2100,28400,High school diploma or equivalent,Moderate-term on-the-job training,6.9,1.8,1.0,1.5,1.0,4.0
+17-3013,Mechanical drafters,71550,-6.0,-2500,2900,42100,Associate's degree,None,6.0,3.8,3.6,1.2,1.4,4.8
+17-3027,Mechanical engineering technologists and technicians,74510,1.3,500,3100,36900,Associate's degree,None,6.3,5.4,2.2,1.2,1.1,4.8
+17-2141,Mechanical engineers,104110,11.2,33500,17800,298500,Bachelor's degree,None,6.4,5.1,2.0,1.2,2.0,4.8
+11-9111,Medical and health services managers,123860,24.2,155100,62300,640400,Bachelor's degree,None,2.0,3.8,1.4,4.4,6.0,5.2
+51-9082,Medical appliance technicians,48030,3.5,400,1300,11300,High school diploma or equivalent,Moderate-term on-the-job training,7.0,4.0,1.6,3.2,1.0,3.7
+31-9092,Medical assistants,45690,12.9,107600,109700,833900,Postsecondary nondegree award,None,4.1,3.8,1.0,4.8,2.0,5.8
+29-2036,Medical dosimetrists,147470,5.0,200,200,3500,Bachelor's degree,None,4.6,5.3,1.3,3.6,2.2,5.0
+31-9093,Medical equipment preparers,47700,10.8,8700,10700,79900,High school diploma or equivalent,Moderate-term on-the-job training,6.8,3.4,1.0,2.4,1.0,5.5
+49-9062,Medical equipment repairers,61660,12.6,9100,8200,71800,Associate's degree,Moderate-term on-the-job training,7.0,4.6,1.0,2.0,1.0,4.8
+29-2072,Medical records specialists,51140,7.8,15600,14000,200700,Postsecondary nondegree award,None,2.9,4.3,1.0,3.4,1.9,7.0
+19-1042,"Medical scientists, except epidemiologists",103410,12.6,22700,10500,181000,Doctoral or professional degree,None,4.3,7.0,2.4,3.3,2.2,3.7
+43-6013,Medical secretaries and administrative assistants,45930,4.8,47100,89200,979000,High school diploma or equivalent,Moderate-term on-the-job training,2.3,3.0,1.0,4.1,3.2,6.7
+31-9094,Medical transcriptionists,40410,-4.4,-1900,6200,42000,Postsecondary nondegree award,None,2.5,3.6,1.7,3.7,1.3,6.2
+13-1121,"Meeting, convention, and event planners",61160,5.8,10000,16800,172100,Bachelor's degree,None,1.0,1.6,2.5,4.6,7.0,5.0
+21-1023,Mental health and substance abuse social workers,60280,10.3,14300,12500,138900,Master's degree,Internship/residency,1.7,4.1,2.8,7.0,2.5,3.1
+27-1026,Merchandise displayers and window trimmers,39390,2.7,4400,17200,164800,High school diploma or equivalent,Short-term on-the-job training,4.4,1.5,4.7,2.2,4.3,3.1
+51-4051,Metal-refining furnace operators and tenders,54430,-2.9,-500,1400,16800,High school diploma or equivalent,Moderate-term on-the-job training,6.9,2.8,1.0,1.0,1.0,4.0
+43-5041,"Meter readers, utilities",48150,-10.5,-2100,1400,19700,High school diploma or equivalent,Short-term on-the-job training,4.9,2.5,1.0,2.2,1.3,6.6
+19-1022,Microbiologists,87990,6.2,1300,1500,20100,Bachelor's degree,None,5.3,7.0,1.9,2.0,1.1,3.8
+25-2022,"Middle school teachers, except special and career/technical education",64370,-0.4,-2600,38800,630100,Bachelor's degree,None,2.6,3.3,4.1,7.0,2.7,3.6
+51-4035,"Milling and planing machine setters, operators, and tenders, metal and plastic",52800,-13.2,-1600,1000,12400,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.4,1.2,1.0,1.0,4.4
+49-9044,Millwrights,65700,0.9,400,3200,40700,High school diploma or equivalent,Apprenticeship,7.0,2.7,1.6,1.0,1.1,3.6
+17-2151,"Mining and geological engineers, including mining safety engineers",106220,3.8,200,300,6200,Bachelor's degree,None,6.1,5.6,1.6,1.8,2.8,4.6
+51-2090,Miscellaneous assemblers and fabricators,44650,1.1,14900,138700,1403500,High school diploma or equivalent,Moderate-term on-the-job training,5.4,1.4,1.6,2.4,3.9,4.6
+51-9023,"Mixing and blending machine setters, operators, and tenders",48990,-6.1,-5900,7900,97300,High school diploma or equivalent,Moderate-term on-the-job training,6.6,1.9,1.1,1.1,1.2,4.2
+49-3042,"Mobile heavy equipment mechanics, except engines",65510,6.7,12100,15000,180300,High school diploma or equivalent,Long-term on-the-job training,7.0,3.5,1.0,1.0,1.0,4.4
+51-4061,"Model makers, metal and plastic",63340,-17.3,-500,200,2600,High school diploma or equivalent,Moderate-term on-the-job training,6.9,2.9,2.7,1.0,1.0,4.0
+51-7031,"Model makers, wood",56550,-3.3,0,100,700,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.6,3.8,1.4,1.6,4.0
+41-9012,Models,48470,-2.1,-100,700,4200,No formal educational credential,None,5.0,1.1,6.9,2.5,3.7,2.3
+51-9195,"Molders, shapers, and casters, except metal and plastic",46170,5.8,2500,5100,43000,High school diploma or equivalent,Long-term on-the-job training,6.6,2.2,2.1,1.0,1.0,4.3
+51-4072,"Molding, coremaking, and casting machine setters, operators, and tenders, metal and plastic",44350,-3.4,-5200,13800,150000,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.3,1.4,1.1,1.1,4.3
+39-4031,"Morticians, undertakers, and funeral arrangers",55010,3.0,800,3000,26700,Associate's degree,Long-term on-the-job training,3.6,1.4,1.8,4.4,4.7,4.7
+39-3021,Motion picture projectionists,38270,-6.2,-100,300,1500,No formal educational credential,Short-term on-the-job training,5.4,2.0,3.1,2.0,2.0,4.4
+49-3051,Motorboat mechanics and service technicians,57550,4.9,1200,2600,25000,High school diploma or equivalent,Long-term on-the-job training,7.0,2.9,1.0,1.0,1.6,3.9
+53-5022,Motorboat operators,47520,4.9,100,300,2800,Postsecondary nondegree award,None,6.5,2.2,1.1,2.0,3.2,3.7
+49-3052,Motorcycle mechanics,48580,2.1,300,1400,14200,Postsecondary nondegree award,Short-term on-the-job training,7.0,3.1,1.2,1.4,1.0,3.6
+51-4081,"Multiple machine tool setters, operators, and tenders, metal and plastic",47180,0.6,800,11600,127100,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.3,1.0,1.1,1.0,4.6
+25-4013,Museum technicians and conservators,51440,3.6,500,1600,14000,Bachelor's degree,None,5.7,3.2,3.1,2.6,1.5,4.6
+27-2041,Music directors and composers,73710,1.2,600,4200,51100,Bachelor's degree,None,2.1,2.3,7.0,3.0,4.8,2.6
+49-9063,Musical instrument repairers and tuners,46420,1.9,100,600,6000,High school diploma or equivalent,Apprenticeship,6.4,2.6,3.5,1.6,1.0,3.5
+27-2042,Musicians and singers,,0.3,600,17400,170400,No formal educational credential,Long-term on-the-job training,2.9,1.5,6.7,3.4,3.4,2.2
+11-9121,Natural sciences managers,167220,8.2,9200,9200,112200,Bachelor's degree,None,2.7,5.9,2.4,3.1,5.6,4.2
+15-1244,Network and computer systems administrators,99130,-4.1,-13200,13400,323600,Bachelor's degree,None,4.2,4.0,1.0,2.2,3.5,6.2
+29-1217,Neurologists,248560,6.4,700,300,11400,Doctoral or professional degree,Internship/residency,4.1,7.0,2.1,5.0,2.4,3.7
+43-4141,New accounts clerks,47670,-6.5,-2500,2300,37900,High school diploma or equivalent,Moderate-term on-the-job training,1.4,1.9,1.0,3.7,4.6,6.9
+27-3023,"News analysts, reporters, and journalists",62200,-5.9,-2800,3400,47100,Bachelor's degree,None,1.5,4.2,5.1,2.8,4.0,3.6
+17-2161,Nuclear engineers,133970,0.4,100,800,16600,Bachelor's degree,None,4.9,6.4,2.0,1.9,2.5,4.5
+29-2033,Nuclear medicine technologists,101370,4.4,800,800,17400,Associate's degree,None,6.0,5.6,1.0,3.1,1.3,5.2
+51-8011,Nuclear power reactor operators,122890,-5.9,-300,400,5200,High school diploma or equivalent,Long-term on-the-job training,5.4,3.1,1.0,2.1,2.6,5.1
+19-4051,Nuclear technicians,110240,1.1,100,900,6700,Associate's degree,Moderate-term on-the-job training,5.8,4.6,1.0,1.8,2.3,5.1
+29-1151,Nurse anesthetists,236590,9.7,5300,2400,54500,Master's degree,None,4.8,5.1,1.0,5.4,2.0,4.2
+29-1161,Nurse midwives,134040,11.5,900,400,8200,Master's degree,None,3.2,4.2,1.9,6.0,3.0,3.4
+29-1171,Nurse practitioners,132300,41.0,137800,29400,336300,Master's degree,None,3.6,5.5,1.4,5.5,2.1,4.1
+31-1131,Nursing assistants,42260,2.6,39000,196200,1505900,Postsecondary nondegree award,None,4.6,2.7,1.0,5.7,1.8,4.2
+25-1072,"Nursing instructors and teachers, postsecondary",80250,17.1,16500,8500,96100,Doctoral or professional degree,None,2.9,4.9,3.3,7.0,2.1,3.2
+29-1218,Obstetricians and gynecologists,292910,1.7,400,500,22800,Doctoral or professional degree,Internship/residency,4.6,5.5,1.4,5.4,2.7,3.7
+19-5011,Occupational health and safety specialists,90150,18.5,26400,17100,143100,Bachelor's degree,None,4.4,5.0,1.3,3.4,3.2,4.7
+19-5012,Occupational health and safety technicians,61560,19.4,6100,3800,31200,High school diploma or equivalent,Moderate-term on-the-job training,5.4,4.9,1.0,2.9,2.6,5.6
+29-1122,Occupational therapists,100330,14.8,25200,10000,169600,Master's degree,None,3.6,4.2,3.1,6.1,1.8,3.1
+31-2012,Occupational therapy aides,39160,3.6,200,600,4400,High school diploma or equivalent,Short-term on-the-job training,3.9,2.6,1.7,6.0,1.8,3.7
+31-2011,Occupational therapy assistants,72300,21.5,11200,8100,52200,Associate's degree,None,3.5,3.5,2.1,6.1,1.1,4.2
+43-9061,"Office clerks, general",45010,-6.0,-156200,249000,2600000,High school diploma or equivalent,Short-term on-the-job training,2.9,1.8,1.0,3.1,3.2,6.8
+43-9071,"Office machine operators, except computer",40960,-14.9,-3800,2100,25800,High school diploma or equivalent,Short-term on-the-job training,4.6,2.1,1.2,1.7,2.1,6.6
+47-2073,Operating engineers and other construction equipment operators,59850,4.6,22300,39200,489500,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.9,1.0,1.1,1.3,3.9
+15-2031,Operations research analysts,88940,11.9,13500,7500,113100,Bachelor's degree,None,1.9,6.3,2.2,2.0,3.1,5.8
+51-9083,Ophthalmic laboratory technicians,39460,2.2,400,2200,18600,High school diploma or equivalent,Moderate-term on-the-job training,6.4,2.9,1.7,1.9,1.4,4.1
+29-2057,Ophthalmic medical technicians,45570,21.4,15500,11800,72500,Postsecondary nondegree award,None,5.3,4.8,1.0,4.6,1.8,4.4
+29-1241,"Ophthalmologists, except pediatric",300080,4.5,400,200,9700,Doctoral or professional degree,Internship/residency,4.4,6.2,1.7,5.5,3.0,3.7
+29-2081,"Opticians, dispensing",47260,4.2,3100,5600,74300,High school diploma or equivalent,Long-term on-the-job training,4.4,2.3,1.4,3.0,3.3,5.4
+29-1041,Optometrists,136570,9.5,4300,2000,45100,Doctoral or professional degree,None,4.8,5.8,1.6,5.0,2.3,3.9
+29-1022,Oral and maxillofacial surgeons,352220,5.6,300,200,5600,Doctoral or professional degree,Internship/residency,5.8,5.8,1.2,4.5,2.2,3.6
+43-4151,Order clerks,46170,-17.5,-13800,6300,78900,"Some college, no degree",Short-term on-the-job training,2.6,1.0,1.0,2.5,4.5,7.0
+31-1132,Orderlies,38290,4.0,2100,7200,52800,High school diploma or equivalent,Short-term on-the-job training,5.4,2.0,1.0,4.2,1.2,4.8
+29-1023,Orthodontists,289140,6.0,400,200,7100,Doctoral or professional degree,Internship/residency,5.6,5.7,1.6,4.0,1.4,4.6
+29-1242,"Orthopedic surgeons, except pediatric",358550,4.0,600,400,15500,Doctoral or professional degree,Internship/residency,5.1,6.5,1.5,4.8,2.4,3.9
+29-2091,Orthotists and prosthetists,81110,12.9,1200,700,9500,Master's degree,Internship/residency,6.0,5.1,2.0,4.3,1.6,3.6
+49-3053,Outdoor power equipment and other small engine mechanics,47880,2.3,900,3800,38300,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.5,1.0,1.2,1.3,4.0
+51-9111,Packaging and filling machine operators and tenders,43220,4.1,15600,41400,377700,High school diploma or equivalent,Moderate-term on-the-job training,6.6,1.4,1.0,1.0,1.8,4.9
+53-7064,"Packers and packagers, hand",36280,-5.0,-27500,61800,555500,No formal educational credential,Short-term on-the-job training,5.6,1.3,1.5,1.4,2.3,5.4
+47-2141,"Painters, construction and maintenance",49400,3.0,9800,24900,326900,No formal educational credential,Moderate-term on-the-job training,7.0,1.5,2.5,1.3,1.0,3.5
+51-9123,"Painting, coating, and decorating workers",41600,1.3,100,700,8200,No formal educational credential,Moderate-term on-the-job training,6.9,1.3,3.4,1.6,1.0,3.4
+51-9196,"Paper goods machine setters, operators, and tenders",50270,-3.6,-3500,9000,96100,High school diploma or equivalent,Moderate-term on-the-job training,6.5,1.7,1.3,1.0,1.4,4.6
+47-2142,Paperhangers,52140,4.3,100,200,2300,No formal educational credential,Long-term on-the-job training,5.9,1.0,3.0,1.6,1.1,3.9
+23-2011,Paralegals and legal assistants,62890,-0.3,-1100,40800,404900,Associate's degree,None,1.7,5.0,2.2,3.1,3.9,5.3
+29-2043,Paramedics,60600,5.7,5800,4300,102200,Postsecondary nondegree award,None,5.2,5.0,1.0,5.5,1.9,3.4
+53-6021,Parking attendants,35150,2.0,2800,16400,139200,No formal educational credential,Short-term on-the-job training,5.6,1.0,1.2,3.0,3.1,5.1
+33-3041,Parking enforcement workers,46730,-1.1,-100,800,9400,High school diploma or equivalent,Short-term on-the-job training,6.4,1.4,1.0,2.6,3.2,5.1
+41-2022,Parts salespersons,38630,3.0,8300,30000,273300,No formal educational credential,Moderate-term on-the-job training,5.6,1.6,1.0,2.0,3.8,5.1
+53-6061,Passenger attendants,37720,6.0,1600,4300,27200,High school diploma or equivalent,Short-term on-the-job training,3.8,1.2,1.0,4.4,3.1,4.4
+51-4062,"Patternmakers, metal and plastic",58000,-22.8,-300,100,1500,High school diploma or equivalent,Moderate-term on-the-job training,6.2,1.7,3.4,1.0,1.0,4.2
+51-7032,"Patternmakers, wood",49630,-2.0,0,100,600,High school diploma or equivalent,Moderate-term on-the-job training,6.6,2.1,4.1,1.3,1.3,4.0
+47-2071,"Paving, surfacing, and tamping equipment operators",53340,-0.9,-400,3100,42300,High school diploma or equivalent,Moderate-term on-the-job training,7.0,1.7,1.0,1.0,1.0,3.7
+43-3051,Payroll and timekeeping clerks,58260,-15.9,-25400,11400,159600,High school diploma or equivalent,Moderate-term on-the-job training,1.8,1.0,1.0,1.9,3.3,7.0
+29-1243,Pediatric surgeons,559030,2.0,0,0,1300,Doctoral or professional degree,Internship/residency,5.0,6.5,1.6,5.0,2.4,3.9
+29-1221,"Pediatricians, general",210040,1.5,600,1000,42200,Doctoral or professional degree,Internship/residency,3.6,6.2,1.9,6.6,2.5,3.6
+13-2052,Personal financial advisors,105070,1.4,4100,17100,299400,Bachelor's degree,Long-term on-the-job training,1.0,3.3,1.7,4.1,5.8,5.6
+11-9179,"Personal service managers, all other",69770,6.2,1600,2000,25500,High school diploma or equivalent,None,3.2,2.7,2.1,5.6,5.4,3.6
+37-2021,Pest control workers,45250,5.5,6000,13700,108700,High school diploma or equivalent,Moderate-term on-the-job training,6.8,2.9,1.0,1.7,2.2,4.2
+37-3012,"Pesticide handlers, sprayers, and applicators, vegetation",46340,3.9,1000,3300,25700,High school diploma or equivalent,Moderate-term on-the-job training,6.5,2.7,1.0,2.0,1.4,3.7
+17-2171,Petroleum engineers,144910,2.0,400,1000,18500,Bachelor's degree,None,5.4,5.3,1.9,1.8,3.0,4.3
+51-8093,"Petroleum pump system operators, refinery operators, and gaugers",96710,-1.9,-600,2700,32900,High school diploma or equivalent,Moderate-term on-the-job training,6.2,2.4,1.0,1.3,2.2,5.1
+29-1051,Pharmacists,140910,5.2,17100,12500,325200,Doctoral or professional degree,None,2.8,5.7,1.5,4.9,2.6,4.6
+31-9095,Pharmacy aides,37680,-0.7,-300,5100,39200,High school diploma or equivalent,Short-term on-the-job training,3.8,1.6,1.0,3.1,3.8,6.8
+29-2052,Pharmacy technicians,45750,6.4,30100,44700,471200,High school diploma or equivalent,Moderate-term on-the-job training,4.2,3.0,1.0,3.3,2.5,7.0
+25-1126,"Philosophy and religion teachers, postsecondary",80260,2.0,500,1800,26800,Doctoral or professional degree,None,2.5,5.1,3.8,7.0,2.8,3.5
+31-9097,Phlebotomists,45230,6.8,9800,18000,143900,Postsecondary nondegree award,None,5.4,4.7,1.0,3.6,1.4,5.4
+27-4021,Photographers,44660,-0.7,-1000,10700,145000,High school diploma or equivalent,Moderate-term on-the-job training,5.5,2.2,5.3,1.9,2.3,3.4
+51-9151,Photographic process workers and processing machine operators,40610,-5.6,-300,600,5300,High school diploma or equivalent,Short-term on-the-job training,5.5,2.1,2.9,1.1,1.1,5.2
+19-2099,"Physical scientists, all other",122570,2.1,600,1400,26600,Bachelor's degree,None,4.9,6.1,1.9,1.3,1.4,4.8
+31-2022,Physical therapist aides,35240,4.0,2000,6400,49000,High school diploma or equivalent,Short-term on-the-job training,4.7,2.6,1.1,6.0,2.1,3.9
+31-2021,Physical therapist assistants,68380,23.0,26200,18500,114100,Associate's degree,None,4.4,3.6,1.5,6.4,1.3,3.8
+29-1123,Physical therapists,102760,11.9,33800,13400,283700,Doctoral or professional degree,None,4.3,4.9,2.2,5.9,2.5,3.1
+29-1071,Physician assistants,135880,21.1,35700,11500,168900,Master's degree,None,4.0,4.9,1.2,5.9,2.0,4.5
+29-1229,"Physicians, all other",265930,3.4,12600,9400,367400,Doctoral or professional degree,Internship/residency,3.8,7.0,1.8,5.3,2.2,3.7
+29-1222,"Physicians, pathologists",312400,4.8,600,300,11800,Doctoral or professional degree,Internship/residency,4.9,7.0,1.4,3.6,1.8,4.7
+19-2012,Physicists,172250,7.2,1700,1300,23200,Doctoral or professional degree,None,4.9,7.0,2.8,2.1,1.8,4.8
+25-1054,"Physics teachers, postsecondary",100310,2.4,400,1100,16400,Doctoral or professional degree,None,3.8,6.0,3.3,6.1,2.4,3.6
+47-2072,Pile driver operators,73300,-5.7,-100,200,2300,High school diploma or equivalent,Moderate-term on-the-job training,7.0,1.9,1.0,1.0,1.2,3.6
+47-2151,Pipelayers,49000,-3.1,-1000,2100,33200,No formal educational credential,Short-term on-the-job training,7.0,2.4,1.0,1.3,1.1,3.5
+51-8099,"Plant and system operators, all other",62470,2.3,300,1200,14300,High school diploma or equivalent,Moderate-term on-the-job training,5.9,3.3,1.0,1.0,2.1,5.3
+47-2161,Plasterers and stucco masons,57660,2.8,600,1500,22900,No formal educational credential,Long-term on-the-job training,7.0,1.6,2.6,1.4,1.0,3.3
+51-4193,"Plating machine setters, operators, and tenders, metal and plastic",43960,-9.7,-3200,2500,33300,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.2,1.4,1.0,1.0,4.1
+47-2152,"Plumbers, pipefitters, and steamfitters",63800,6.8,34500,42000,510600,High school diploma or equivalent,Apprenticeship,7.0,2.2,1.0,1.2,1.0,3.7
+29-1081,Podiatrists,160300,2.0,200,200,10000,Doctoral or professional degree,Internship/residency,5.3,5.8,1.7,4.9,2.1,3.3
+33-3051,Police and sheriff's patrol officers,76210,3.5,24200,51500,693200,High school diploma or equivalent,Moderate-term on-the-job training,5.4,2.8,1.1,3.4,4.1,4.4
+25-1065,"Political science teachers, postsecondary",98070,2.5,500,1500,21500,Doctoral or professional degree,None,2.0,5.5,3.7,6.9,3.2,3.0
+19-3094,Political scientists,142080,-2.0,-100,400,6100,Master's degree,None,1.0,6.7,3.9,3.4,3.6,3.5
+43-5051,Postal service clerks,62130,-0.3,-200,5300,70900,No formal educational credential,Short-term on-the-job training,3.2,1.0,1.0,2.6,2.7,6.6
+43-5052,Postal service mail carriers,60550,-0.3,-900,19600,316400,No formal educational credential,Short-term on-the-job training,3.6,1.0,1.0,2.7,2.9,6.3
+43-5053,"Postal service mail sorters, processors, and processing machine operators",58470,-5.3,-5300,7300,101200,No formal educational credential,Short-term on-the-job training,4.6,1.5,1.0,1.8,1.7,5.9
+11-9131,Postmasters and mail superintendents,96660,-0.3,0,900,13300,High school diploma or equivalent,Moderate-term on-the-job training,2.1,1.3,1.2,3.4,6.0,5.7
+51-4052,"Pourers and casters, metal",51810,-5.0,-200,400,4600,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.4,1.1,1.0,1.0,3.8
+51-8012,Power distributors and dispatchers,106730,1.2,100,700,8600,High school diploma or equivalent,Long-term on-the-job training,5.2,2.4,1.0,2.0,3.1,5.1
+51-8013,Power plant operators,102040,-5.1,-1500,2300,29800,High school diploma or equivalent,Long-term on-the-job training,6.8,2.8,1.0,1.2,1.9,5.1
+51-5111,Prepress technicians and workers,48690,-15.3,-3800,2100,24700,Postsecondary nondegree award,None,5.0,2.0,3.1,1.6,1.4,5.8
+25-2011,"Preschool teachers, except special education",38140,4.5,26200,66700,583200,Associate's degree,None,2.9,2.8,4.0,7.0,2.5,3.6
+51-6021,"Pressers, textile, garment, and related materials",35060,-15.7,-4100,2200,26300,No formal educational credential,Short-term on-the-job training,6.4,1.5,2.3,1.2,1.0,3.5
+51-5113,Print binding and finishing workers,42290,-17.5,-5600,2300,32300,High school diploma or equivalent,Moderate-term on-the-job training,5.4,1.2,2.0,1.5,1.2,5.5
+51-5112,Printing press operators,45780,-8.7,-12600,12100,144000,High school diploma or equivalent,Moderate-term on-the-job training,4.8,1.2,1.7,1.7,1.8,5.4
+33-9021,Private detectives and investigators,51220,5.5,2200,3200,39500,High school diploma or equivalent,Moderate-term on-the-job training,2.4,3.9,1.4,2.9,4.1,5.4
+21-1092,Probation officers and correctional treatment specialists,66270,3.0,2800,7900,93700,Bachelor's degree,Moderate-term on-the-job training,2.4,3.4,2.2,5.6,3.9,4.2
+43-3061,Procurement clerks,50580,-8.1,-4600,3700,56900,High school diploma or equivalent,Moderate-term on-the-job training,3.2,1.7,1.0,1.6,4.1,7.0
+27-2012,Producers and directors,90360,4.0,7300,12100,181000,Bachelor's degree,None,2.1,2.2,6.1,3.1,5.8,3.6
+43-5061,"Production, planning, and expediting clerks",59650,-1.3,-5000,32600,392100,High school diploma or equivalent,Moderate-term on-the-job training,3.1,1.2,1.1,2.1,4.9,5.9
+13-1082,Project management specialists,102320,6.7,73200,76500,1094300,Bachelor's degree,None,1.5,2.8,1.6,3.3,6.3,5.6
+43-9081,Proofreaders and copy markers,51120,-0.9,-100,1100,8500,Bachelor's degree,None,1.4,2.5,3.6,2.2,1.5,6.2
+13-2020,Property appraisers and assessors,67960,3.5,2400,5200,68400,Bachelor's degree,Long-term on-the-job training,2.7,2.8,1.6,2.6,4.9,5.8
+11-9141,"Property, real estate, and community association managers",69990,3.7,17100,36900,460400,High school diploma or equivalent,Short-term on-the-job training,3.3,2.1,1.7,3.5,6.7,5.3
+29-1024,Prosthodontists,311180,5.8,100,0,1000,Doctoral or professional degree,Internship/residency,6.2,5.5,1.8,4.6,1.4,3.2
+33-9099,"Protective service workers, all other",42540,3.0,2400,22600,82100,High school diploma or equivalent,Short-term on-the-job training,3.9,3.4,1.0,2.7,4.8,5.7
+31-1133,Psychiatric aides,44910,1.9,700,4900,36900,High school diploma or equivalent,Short-term on-the-job training,3.4,4.0,1.8,6.8,1.7,3.7
+29-2053,Psychiatric technicians,45130,22.3,36000,17000,161500,Postsecondary nondegree award,Short-term on-the-job training,3.3,4.6,2.1,6.9,1.5,3.5
+29-1223,Psychiatrists,281870,7.2,2100,900,30000,Doctoral or professional degree,Internship/residency,2.3,6.6,2.6,5.8,2.0,3.6
+19-3039,"Psychologists, all other",110840,2.3,1400,3500,60000,Master's degree,Internship/residency,2.6,7.0,3.3,5.3,1.7,3.3
+25-1066,"Psychology teachers, postsecondary",80340,4.0,2100,3700,52300,Doctoral or professional degree,None,2.1,5.6,3.9,7.0,2.3,3.3
+11-2032,Public relations managers,146910,5.7,4600,6100,80800,Bachelor's degree,None,1.0,2.3,3.7,4.2,7.0,4.4
+27-3031,Public relations specialists,74750,1.8,5700,23000,314500,Bachelor's degree,None,1.0,2.7,4.7,3.9,5.8,3.4
+43-5031,Public safety telecommunicators,53040,3.7,3900,9000,105600,High school diploma or equivalent,Moderate-term on-the-job training,4.3,2.9,1.0,3.6,2.9,5.5
+53-7072,"Pump operators, except wellhead pumpers",61770,4.3,400,1000,9800,High school diploma or equivalent,Moderate-term on-the-job training,6.7,2.3,1.0,1.3,1.5,4.5
+11-3061,Purchasing managers,148080,4.0,3500,6400,88300,Bachelor's degree,None,2.5,1.8,1.2,2.7,7.0,6.0
+29-1124,Radiation therapists,105310,2.8,500,700,17400,Associate's degree,None,5.0,4.6,1.2,4.8,1.7,4.5
+49-2021,"Radio, cellular, and tower equipment installers and repairers",63520,1.2,100,1000,11300,Associate's degree,Moderate-term on-the-job training,6.7,3.5,1.0,1.4,1.4,4.5
+29-2034,Radiologic technologists and technicians,80110,5.0,11800,13000,234200,Associate's degree,None,5.9,4.9,1.0,3.4,1.0,5.1
+29-1224,Radiologists,420860,3.4,1000,700,28700,Doctoral or professional degree,Internship/residency,4.9,6.6,1.4,3.8,2.2,4.5
+49-3043,Rail car repairers,67530,2.6,500,1600,20100,High school diploma or equivalent,Long-term on-the-job training,7.0,2.8,1.2,1.5,1.2,3.9
+53-4013,"Rail yard engineers, dinkey operators, and hostlers",60600,0.8,0,300,3500,High school diploma or equivalent,Moderate-term on-the-job training,6.8,2.0,1.0,1.8,2.1,4.3
+47-4061,Rail-track laying and maintenance equipment operators,70070,1.5,300,1200,17400,High school diploma or equivalent,Moderate-term on-the-job training,7.0,1.7,1.0,1.0,1.0,4.1
+53-4022,"Railroad brake, signal, and switch operators and locomotive firers",68840,0.8,100,900,10700,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.1,1.0,1.2,1.4,4.2
+53-4031,Railroad conductors and yardmasters,78000,0.9,300,3000,38900,High school diploma or equivalent,Moderate-term on-the-job training,5.8,2.0,1.0,1.8,3.8,4.9
+41-9021,Real estate brokers,73220,0.8,800,7800,103500,High school diploma or equivalent,None,2.7,1.5,1.0,2.9,6.5,5.8
+41-9022,Real estate sales agents,52830,1.7,7400,32600,427000,High school diploma or equivalent,Moderate-term on-the-job training,2.1,1.5,1.9,3.5,6.5,4.9
+43-4171,Receptionists and information clerks,38010,-1.7,-16000,105100,947500,High school diploma or equivalent,Short-term on-the-job training,2.0,1.8,1.1,3.6,4.3,6.3
+25-1193,"Recreation and fitness studies teachers, postsecondary",77270,2.2,300,1000,15200,Doctoral or professional degree,None,3.2,4.7,3.4,7.0,2.6,3.7
+39-9032,Recreation workers,36560,4.3,15000,67000,346900,High school diploma or equivalent,Short-term on-the-job training,3.8,2.0,3.0,4.9,4.5,3.5
+29-1125,Recreational therapists,61960,4.8,800,1400,15600,Bachelor's degree,None,3.7,4.3,2.9,6.8,2.5,2.7
+49-3092,Recreational vehicle service technicians,52000,9.7,1700,2200,17500,High school diploma or equivalent,Long-term on-the-job training,7.0,2.6,1.0,1.6,1.2,4.1
+49-9045,"Refractory materials repairers, except brickmasons",61290,-13.7,-200,100,1100,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.2,1.3,1.0,1.0,3.6
+53-7081,Refuse and recyclable material collectors,49690,2.1,3200,15500,156400,No formal educational credential,Short-term on-the-job training,7.0,1.8,1.0,1.3,1.4,4.5
+29-1141,Registered nurses,97550,5.6,194700,180800,3465400,Bachelor's degree,None,3.5,4.7,1.3,5.6,2.4,4.8
+21-1015,Rehabilitation counselors,46850,2.2,2200,8200,96900,Master's degree,None,1.2,3.3,3.0,6.8,3.6,3.3
+47-2171,Reinforcing iron and rebar workers,58970,-5.3,-900,1000,16600,High school diploma or equivalent,Apprenticeship,7.0,2.2,1.1,1.2,1.3,3.5
+43-4181,Reservation and transportation ticket agents and travel clerks,44390,2.5,3000,11800,120100,High school diploma or equivalent,Short-term on-the-job training,2.1,1.0,1.3,4.4,4.1,5.5
+39-9041,Residential advisors,42240,3.5,3300,16500,94100,High school diploma or equivalent,Short-term on-the-job training,2.8,2.4,2.2,5.3,3.8,4.6
+29-1126,Respiratory therapists,82280,8.5,12100,8600,142000,Associate's degree,None,5.0,4.7,1.0,4.9,1.7,3.9
+41-2031,Retail salespersons,35410,-0.3,-14000,520600,3998100,No formal educational credential,Short-term on-the-job training,3.2,1.0,2.0,3.0,6.1,5.2
+49-9096,Riggers,62640,3.9,900,1700,22500,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.4,1.4,1.0,2.0,3.6
+47-5051,"Rock splitters, quarry",48740,5.8,200,400,3500,No formal educational credential,Short-term on-the-job training,7.0,2.1,1.7,1.3,1.2,3.2
+51-4023,"Rolling machine setters, operators, and tenders, metal and plastic",50140,-8.3,-2100,1900,25300,High school diploma or equivalent,Moderate-term on-the-job training,6.8,1.7,1.0,1.0,1.0,4.0
+47-5043,"Roof bolters, mining",78540,-18.9,-400,100,2200,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.5,1.0,1.0,1.0,3.3
+47-2181,Roofers,55440,5.3,8800,12000,166900,No formal educational credential,Moderate-term on-the-job training,7.0,1.3,1.2,1.5,1.6,3.5
+47-5012,"Rotary drill operators, oil and gas",67890,0.8,100,1100,12700,No formal educational credential,Moderate-term on-the-job training,7.0,3.0,1.0,1.2,2.2,3.8
+47-5071,"Roustabouts, oil and gas",46960,3.6,1700,4100,45500,No formal educational credential,Moderate-term on-the-job training,7.0,1.8,1.0,1.0,1.0,3.3
+53-5011,Sailors and marine oilers,51520,3.2,1100,3600,33000,No formal educational credential,Moderate-term on-the-job training,7.0,2.6,1.0,1.2,2.4,4.0
+41-9031,Sales engineers,124900,2.8,1400,3800,51600,Bachelor's degree,Moderate-term on-the-job training,3.4,3.6,1.8,2.8,5.8,4.5
+11-2022,Sales managers,148270,4.5,29000,47300,650100,Bachelor's degree,None,1.5,1.7,1.4,3.4,7.0,5.5
+41-3091,"Sales representatives of services, except advertising, insurance, financial services, and travel",69990,2.7,33900,115700,1272700,High school diploma or equivalent,Moderate-term on-the-job training,1.1,1.9,1.4,3.8,6.7,5.1
+41-4012,"Sales representatives, wholesale and manufacturing, except technical and scientific products",72080,-0.9,-11200,99800,1279400,High school diploma or equivalent,Moderate-term on-the-job training,2.6,2.2,1.6,2.7,6.1,4.9
+41-4011,"Sales representatives, wholesale and manufacturing, technical and scientific products",104920,1.2,3500,23600,292000,Bachelor's degree,Moderate-term on-the-job training,2.8,3.2,1.4,3.1,5.3,5.1
+51-7041,"Sawing machine setters, operators, and tenders, wood",42770,-1.0,-400,4500,41200,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.4,1.0,1.2,1.0,3.9
+33-9094,School bus monitors,35100,-1.9,-1400,13400,76700,High school diploma or equivalent,Short-term on-the-job training,3.4,1.5,1.7,5.2,2.0,4.8
+19-3034,School psychologists,95990,0.8,500,3400,64000,Master's degree,Internship/residency,1.0,5.0,3.3,6.8,2.8,4.0
+25-2031,"Secondary school teachers, except special and career/technical education",72040,-0.2,-2500,63500,1087500,Bachelor's degree,None,2.7,3.2,3.8,7.0,2.9,3.6
+43-6014,"Secretaries and administrative assistants, except legal, medical, and executive",47540,-6.0,-114100,163900,1889800,High school diploma or equivalent,Short-term on-the-job training,2.0,1.4,1.0,3.6,4.2,7.0
+41-3031,"Securities, commodities, and financial services sales agents",78660,1.4,7500,35100,531000,Bachelor's degree,Moderate-term on-the-job training,1.3,2.5,1.3,3.1,6.1,5.3
+49-2098,Security and fire alarm systems installers,60070,6.8,5900,8500,86300,High school diploma or equivalent,Moderate-term on-the-job training,6.7,3.4,1.0,1.4,1.6,4.9
+33-9032,Security guards,38020,0.9,11300,156000,1294300,High school diploma or equivalent,Short-term on-the-job training,6.4,2.3,1.0,2.6,2.9,4.8
+25-3021,Self-enrichment teachers,46800,3.5,14600,50000,419100,High school diploma or equivalent,None,2.5,3.0,4.2,7.0,3.2,3.1
+51-9141,Semiconductor processing technicians,51430,8.2,2600,3400,31200,High school diploma or equivalent,Moderate-term on-the-job training,6.4,3.1,1.0,1.1,1.5,5.2
+51-9012,"Separating, filtering, clarifying, precipitating, and still machine setters, operators, and tenders",51610,-5.7,-3500,5200,61400,High school diploma or equivalent,Moderate-term on-the-job training,6.3,2.3,1.0,1.1,1.1,4.5
+47-4071,Septic tank servicers and sewer pipe cleaners,49880,7.8,2500,2800,31900,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.1,1.0,1.4,1.2,4.3
+47-5013,"Service unit operators, oil and gas",58160,1.1,500,3800,43800,No formal educational credential,Moderate-term on-the-job training,7.0,2.6,1.0,1.2,1.8,4.1
+27-1027,Set and exhibit designers,75240,1.4,500,2200,31600,Bachelor's degree,None,3.7,2.8,6.7,3.0,3.9,3.3
+51-6051,"Sewers, hand",36480,-12.0,-600,600,5300,No formal educational credential,Moderate-term on-the-job training,6.5,1.0,2.4,1.6,1.2,3.2
+51-6031,Sewing machine operators,36670,-15.1,-17700,9800,117200,No formal educational credential,Short-term on-the-job training,6.8,1.4,1.8,1.2,1.2,4.0
+39-5093,Shampooers,32600,5.6,900,2200,15400,No formal educational credential,Short-term on-the-job training,5.5,1.4,1.6,3.8,2.5,3.4
+47-2211,Sheet metal workers,61800,2.5,3300,9800,131100,High school diploma or equivalent,Apprenticeship,7.0,2.1,1.6,1.0,1.0,3.6
+53-5031,Ship engineers,109530,2.7,200,900,8800,Postsecondary nondegree award,None,6.4,3.5,1.0,1.8,3.7,4.9
+43-5071,"Shipping, receiving, and inventory clerks",45260,-7.6,-62800,61300,827700,High school diploma or equivalent,Short-term on-the-job training,4.0,1.2,1.0,1.4,3.1,7.0
+51-6041,Shoe and leather workers and repairers,37800,-6.5,-700,1000,10300,High school diploma or equivalent,Moderate-term on-the-job training,6.9,1.6,3.1,1.3,1.5,3.2
+51-6042,Shoe machine operators and tenders,35650,-6.9,-300,400,4600,High school diploma or equivalent,Short-term on-the-job training,6.7,1.8,1.7,1.3,1.5,3.9
+53-3053,Shuttle drivers and chauffeurs,37290,7.1,17900,35500,251500,No formal educational credential,Short-term on-the-job training,6.5,1.0,1.0,3.0,2.1,4.2
+49-9097,Signal and track switch repairers,92460,1.8,200,800,8700,High school diploma or equivalent,Moderate-term on-the-job training,6.5,2.6,1.0,1.2,1.0,4.5
+39-5094,Skincare specialists,45330,8.8,9100,14200,104200,Postsecondary nondegree award,None,5.5,2.0,3.0,4.2,3.1,3.4
+51-3023,Slaughterers and meat packers,40130,2.0,1500,7700,71200,No formal educational credential,Short-term on-the-job training,6.6,2.2,1.3,1.7,2.1,3.5
+11-9151,Social and community service managers,80390,7.2,16600,18500,231000,Bachelor's degree,None,1.0,2.2,2.4,5.4,7.0,4.2
+21-1093,Social and human service assistants,45930,7.4,34200,48900,463400,High school diploma or equivalent,Short-term on-the-job training,1.3,2.8,2.0,6.1,3.6,4.6
+19-4061,Social science research assistants,61990,5.0,1900,4900,38400,Bachelor's degree,None,2.4,6.1,1.9,2.7,2.3,5.9
+19-3099,"Social scientists and related workers, all other",101110,-0.2,-100,2700,41500,Bachelor's degree,None,3.6,5.6,2.0,1.8,3.1,4.9
+25-1113,"Social work teachers, postsecondary",77570,2.6,400,1100,16000,Doctoral or professional degree,None,2.2,5.0,3.9,7.0,2.8,3.0
+19-3041,Sociologists,106030,3.8,100,200,2700,Master's degree,None,1.6,6.5,4.0,4.4,3.1,3.6
+25-1067,"Sociology teachers, postsecondary",84290,2.2,300,1000,14600,Doctoral or professional degree,None,2.6,5.7,3.6,6.7,2.5,3.3
+15-1252,Software developers,135980,10.2,174700,95300,1717800,Bachelor's degree,None,3.6,6.0,2.4,1.8,1.9,5.6
+15-1253,Software quality assurance analysts and testers,104300,5.7,10600,10700,187600,Bachelor's degree,None,3.8,5.8,1.7,1.5,1.6,5.7
+19-1013,Soil and plant scientists,78850,6.7,1300,1400,19900,Bachelor's degree,None,6.4,6.7,2.1,1.7,1.7,3.4
+47-2231,Solar photovoltaic installers,53140,36.5,11300,4200,31100,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.6,1.4,1.2,1.7,4.1
+27-4014,Sound engineering technicians,73130,-3.1,-500,1000,15000,Postsecondary nondegree award,Short-term on-the-job training,5.1,2.7,4.4,1.7,2.2,4.2
+25-2059,"Special education teachers, all other",76580,1.9,700,2300,34800,Bachelor's degree,None,4.1,3.6,2.5,7.0,1.9,4.2
+25-2057,"Special education teachers, middle school",66810,-0.4,-400,6000,94800,Bachelor's degree,None,2.3,3.9,4.0,7.0,1.8,3.3
+25-2051,"Special education teachers, preschool",64830,2.4,700,2000,30500,Bachelor's degree,None,2.7,3.5,4.0,7.0,1.7,3.2
+25-2058,"Special education teachers, secondary school",74260,-0.2,-400,10400,164800,Bachelor's degree,None,2.4,3.8,3.8,7.0,1.9,3.5
+27-1014,Special effects artists and animators,102030,-0.3,-100,4200,51900,Bachelor's degree,None,3.7,2.8,7.0,2.2,2.6,3.1
+29-1127,Speech-language pathologists,97870,16.6,32100,12500,193400,Master's degree,Internship/residency,2.6,5.6,3.0,6.1,1.4,4.0
+51-8021,Stationary engineers and boiler operators,78620,3.1,1000,3200,31200,High school diploma or equivalent,Long-term on-the-job training,7.0,3.2,1.0,1.1,1.2,4.4
+43-9111,Statistical assistants,50330,-1.8,-100,500,5100,Bachelor's degree,None,2.4,4.5,1.0,1.4,1.7,7.0
+15-2041,Statisticians,105650,11.0,3400,1900,31300,Master's degree,None,2.1,6.6,1.8,1.7,1.8,6.0
+53-7065,Stockers and order fillers,37330,8.9,250700,430700,2804300,No formal educational credential,Short-term on-the-job training,4.8,1.0,1.0,1.9,3.3,6.2
+47-2022,Stonemasons,57390,-5.4,-500,500,9300,High school diploma or equivalent,Apprenticeship,7.0,2.1,2.9,1.9,1.3,3.0
+47-2221,Structural iron and steel workers,62780,3.1,2100,5900,68300,High school diploma or equivalent,Apprenticeship,7.0,2.8,1.4,1.2,1.2,3.7
+51-2041,Structural metal fabricators and fitters,51330,-6.2,-3200,4800,52300,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.6,1.7,1.0,1.1,3.9
+21-1018,"Substance abuse, behavioral disorder, and mental health counselors",59350,18.4,98000,50500,533400,Master's degree,Internship/residency,1.3,4.4,3.1,6.8,3.0,3.4
+25-3031,"Substitute teachers, short-term",41670,2.0,10900,65000,556100,Bachelor's degree,None,2.2,2.5,3.4,6.7,2.4,3.6
+53-4041,Subway and streetcar operators,86380,3.7,400,900,10500,High school diploma or equivalent,Moderate-term on-the-job training,5.9,1.4,1.0,2.8,2.3,4.3
+29-9093,Surgical assistants,66800,6.1,1500,1400,24400,Postsecondary nondegree award,None,5.7,3.4,1.0,3.8,1.8,4.4
+29-2055,Surgical technologists,64650,5.0,5900,7100,118400,Postsecondary nondegree award,None,6.3,3.2,1.0,3.8,1.6,4.8
+19-3022,Survey researchers,69460,-4.8,-500,600,9800,Master's degree,None,1.7,6.1,2.3,2.3,3.0,5.2
+17-3031,Surveying and mapping technicians,54240,5.8,3400,6900,58800,High school diploma or equivalent,Moderate-term on-the-job training,5.9,4.0,1.9,1.0,1.0,5.6
+17-1022,Surveyors,75440,5.8,3000,3100,52000,Bachelor's degree,Internship/residency,5.2,4.7,2.1,1.6,1.9,5.3
+43-2011,"Switchboard operators, including answering service",38630,-26.0,-9200,3100,35400,High school diploma or equivalent,Short-term on-the-job training,3.6,1.4,1.0,2.9,3.2,6.0
+51-6052,"Tailors, dressmakers, and custom sewers",41640,-8.8,-2900,3700,33200,No formal educational credential,Moderate-term on-the-job training,5.9,1.2,4.0,2.0,2.4,3.1
+53-7121,"Tank car, truck, and ship loaders",58870,2.8,400,1300,12800,No formal educational credential,Short-term on-the-job training,7.0,2.0,1.0,1.0,1.3,4.8
+47-2082,Tapers,68270,-1.6,-300,900,15800,No formal educational credential,Moderate-term on-the-job training,6.5,1.6,1.7,1.4,1.1,3.4
+13-2081,"Tax examiners and collectors, and revenue agents",62370,-1.0,-600,4400,60100,Bachelor's degree,Moderate-term on-the-job training,1.2,2.5,1.0,3.2,4.4,6.8
+13-2082,Tax preparers,54920,4.7,4500,9400,95800,High school diploma or equivalent,Moderate-term on-the-job training,2.2,2.4,1.0,2.3,3.4,6.8
+53-3054,Taxi drivers,42100,11.5,23500,20400,204200,No formal educational credential,Short-term on-the-job training,5.7,1.1,1.0,2.8,2.5,4.8
+25-9045,"Teaching assistants, except postsecondary",36780,-0.3,-4900,176200,1463000,"Some college, no degree",None,2.6,2.3,2.8,6.5,3.0,4.2
+25-9044,"Teaching assistants, postsecondary",42910,2.7,5500,25700,205500,Bachelor's degree,None,2.2,3.1,2.0,6.5,2.8,5.0
+27-3042,Technical writers,90390,0.8,400,3200,46400,Bachelor's degree,Short-term on-the-job training,2.8,3.7,4.2,2.0,2.0,5.3
+49-2022,"Telecommunications equipment installers and repairers, except line installers",63890,-3.3,-4700,11300,143100,Postsecondary nondegree award,Moderate-term on-the-job training,6.4,2.4,1.0,1.8,1.6,4.8
+49-9052,Telecommunications line installers and repairers,74330,-3.4,-3500,8000,103400,High school diploma or equivalent,Long-term on-the-job training,6.5,2.5,1.0,1.6,2.0,4.2
+41-9041,Telemarketers,35450,-21.4,-13000,5800,60900,No formal educational credential,Short-term on-the-job training,1.9,1.1,1.2,3.6,5.4,5.1
+43-2021,Telephone operators,41740,-27.6,-1000,200,3500,High school diploma or equivalent,Short-term on-the-job training,3.2,1.1,1.0,4.0,3.3,6.2
+43-3071,Tellers,43030,-13.2,-44700,26800,339200,High school diploma or equivalent,Short-term on-the-job training,2.3,1.4,1.0,2.4,4.2,6.9
+47-2053,Terrazzo workers and finishers,76170,-13.0,-200,100,1200,High school diploma or equivalent,Apprenticeship,7.0,1.8,1.9,1.0,1.0,3.3
+51-6061,Textile bleaching and dyeing machine operators and tenders,38180,-12.5,-700,600,5700,High school diploma or equivalent,Short-term on-the-job training,6.8,2.1,1.3,1.3,1.2,4.2
+51-6062,"Textile cutting machine setters, operators, and tenders",38760,-13.6,-1300,900,9400,High school diploma or equivalent,Moderate-term on-the-job training,6.4,1.6,1.5,1.2,1.6,4.5
+51-6063,"Textile knitting and weaving machine setters, operators, and tenders",39530,-13.7,-1900,1300,13900,High school diploma or equivalent,Short-term on-the-job training,7.0,1.8,1.6,1.0,1.4,4.3
+51-6064,"Textile winding, twisting, and drawing out machine setters, operators, and tenders",38670,-10.3,-2400,2400,23500,High school diploma or equivalent,Moderate-term on-the-job training,6.5,1.5,1.3,1.0,1.5,4.3
+29-1129,"Therapists, all other",77930,12.6,7100,3600,56100,Bachelor's degree,None,3.0,3.7,5.5,5.6,2.3,2.9
+47-2044,Tile and stone setters,55690,9.8,4400,3300,45200,No formal educational credential,Long-term on-the-job training,7.0,1.5,2.5,1.3,1.0,3.7
+51-2061,Timing device assemblers and adjusters,62620,-6.1,0,0,200,High school diploma or equivalent,Moderate-term on-the-job training,6.7,2.1,1.2,1.0,1.1,4.6
+51-9197,Tire builders,57390,0.8,200,1900,20300,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.3,1.0,1.1,1.0,3.8
+49-3093,Tire repairers and changers,37710,3.4,3800,12900,112200,High school diploma or equivalent,Short-term on-the-job training,7.0,1.8,1.0,1.8,1.6,3.4
+23-2093,"Title examiners, abstractors, and searchers",58650,2.1,1300,5300,59800,High school diploma or equivalent,Moderate-term on-the-job training,2.4,2.6,1.1,2.3,3.4,6.7
+51-4111,Tool and die makers,64050,-9.2,-5200,4300,56700,Postsecondary nondegree award,Long-term on-the-job training,6.9,3.0,1.9,1.0,1.0,4.2
+51-4194,"Tool grinders, filers, and sharpeners",50060,-6.8,-400,500,5800,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.0,1.2,1.0,1.0,4.2
+39-7010,Tour and travel guides,38120,6.3,3900,11900,62200,High school diploma or equivalent,Moderate-term on-the-job training,3.3,2.4,3.5,5.4,3.6,2.8
+53-6041,Traffic technicians,59090,4.0,300,900,8100,High school diploma or equivalent,Moderate-term on-the-job training,4.9,4.4,1.4,1.9,2.0,4.5
+11-3131,Training and development managers,133000,6.4,3200,4100,50200,Bachelor's degree,None,1.9,3.0,2.6,5.5,6.4,4.0
+13-1151,Training and development specialists,69280,10.8,51100,46000,472500,Bachelor's degree,None,2.0,4.0,3.2,5.6,3.7,3.8
+33-3052,Transit and railroad police,90230,3.2,100,300,4400,High school diploma or equivalent,Moderate-term on-the-job training,6.2,2.3,1.0,2.5,3.2,4.9
+53-6051,Transportation inspectors,92100,2.2,600,2300,25100,High school diploma or equivalent,Moderate-term on-the-job training,5.7,2.9,1.0,1.6,2.6,6.2
+33-9093,Transportation security screeners,66770,-4.2,-2200,4500,53500,High school diploma or equivalent,Short-term on-the-job training,5.2,2.0,1.0,2.4,2.6,5.5
+11-3071,"Transportation, storage, and distribution managers",107230,6.1,14000,18300,228100,High school diploma or equivalent,None,3.6,2.6,1.0,2.4,6.0,5.7
+41-3041,Travel agents,50160,0.2,100,5900,61500,High school diploma or equivalent,Moderate-term on-the-job training,1.2,1.5,1.9,4.3,5.8,5.8
+37-3013,Tree trimmers and pruners,50960,4.2,3000,7900,70600,High school diploma or equivalent,Short-term on-the-job training,7.0,2.1,1.0,1.8,1.2,3.1
+25-3041,Tutors,43350,-0.2,-500,34200,208400,"Some college, no degree",None,2.3,2.8,3.1,6.8,1.7,3.4
+27-2023,"Umpires, referees, and other sports officials",40710,5.2,900,4300,18200,High school diploma or equivalent,Moderate-term on-the-job training,4.3,1.6,1.2,3.4,5.8,4.5
+51-6093,Upholsterers,46340,-2.3,-500,1700,22700,High school diploma or equivalent,Moderate-term on-the-job training,6.8,1.8,2.9,1.4,1.0,2.9
+19-3051,Urban and regional planners,89320,3.9,1800,3200,45800,Master's degree,None,3.2,5.3,3.1,3.0,4.5,4.0
+39-3031,"Ushers, lobby attendants, and ticket takers",32910,0.9,1100,27300,124500,No formal educational credential,Short-term on-the-job training,3.2,1.0,1.4,4.7,4.2,4.8
+29-1131,Veterinarians,130100,9.4,8600,3100,91100,Doctoral or professional degree,None,6.0,6.0,1.0,3.4,1.7,3.5
+31-9096,Veterinary assistants and laboratory animal caretakers,38150,9.1,12000,23200,132100,High school diploma or equivalent,Short-term on-the-job training,6.3,4.2,1.0,3.5,1.0,4.0
+29-2056,Veterinary technologists and technicians,47380,9.4,12300,13400,131400,Associate's degree,None,6.7,5.3,1.0,3.0,1.0,4.6
+35-3031,Waiters and waitresses,35230,2.0,46500,423100,2284400,No formal educational credential,Short-term on-the-job training,4.1,1.0,1.8,4.7,4.1,5.0
+49-9064,Watch and clock repairers,67230,-0.3,0,100,1400,High school diploma or equivalent,Long-term on-the-job training,6.5,2.0,1.3,1.4,1.1,4.4
+51-8031,Water and wastewater treatment plant and system operators,60020,-5.7,-7500,10000,131000,High school diploma or equivalent,Long-term on-the-job training,6.8,2.6,1.0,1.6,1.6,4.6
+15-1255,Web and digital interface designers,104000,6.0,8000,8300,132700,Bachelor's degree,None,2.6,4.9,4.5,2.2,3.1,4.4
+15-1254,Web developers,92650,3.8,3300,5300,87400,Bachelor's degree,None,3.0,5.0,3.1,2.2,3.0,5.0
+43-5111,"Weighers, measurers, checkers, and samplers, recordkeeping",46380,-4.8,-2600,4700,53600,High school diploma or equivalent,Short-term on-the-job training,5.3,2.4,1.0,1.0,1.8,6.4
+51-4121,"Welders, cutters, solderers, and brazers",53750,2.4,10300,40300,437700,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.1,1.4,1.1,1.5,3.6
+51-4122,"Welding, soldering, and brazing machine setters, operators, and tenders",47920,-8.9,-2900,2500,32900,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.0,1.3,1.1,1.5,3.9
+53-7073,Wellhead pumpers,69960,-2.0,-400,1700,18400,High school diploma or equivalent,Moderate-term on-the-job training,6.9,2.3,1.0,1.1,1.8,4.3
+49-9081,Wind turbine service technicians,64120,29.5,3500,1500,11800,Postsecondary nondegree award,Long-term on-the-job training,7.0,3.6,1.0,1.6,1.8,4.3
+51-7042,"Woodworking machine setters, operators, and tenders, except sawing",43380,-2.5,-1500,5300,60900,High school diploma or equivalent,Moderate-term on-the-job training,7.0,2.4,1.1,1.2,1.0,4.1
+43-9022,Word processors and typists,49280,-34.4,-13900,1900,40400,High school diploma or equivalent,Short-term on-the-job training,2.9,1.9,2.3,2.2,1.9,6.6
+27-3043,Writers and authors,76910,-0.3,-500,11900,140300,Bachelor's degree,Long-term on-the-job training,1.0,3.2,6.7,2.9,4.8,3.3
+19-1023,Zoologists and wildlife biologists,76780,3.6,700,1400,19500,Bachelor's degree,None,5.4,7.0,2.3,2.6,2.3,3.7
